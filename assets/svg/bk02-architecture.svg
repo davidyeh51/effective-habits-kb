@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="420" rx="14" fill="#FFFFFF"/>
+  <!-- Top Thesis -->
+  <rect x="190" y="18" width="580" height="60" rx="10" fill="#051C2C"/>
+  <text x="480" y="42" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle" letter-spacing="1.2">CORE THESIS｜全書四大飛輪架構（37 條人生法則）</text>
+  <text x="480" y="65" font-size="16.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">世界太大，容不下小計劃：以信任建社群 × 以行動校準方向</text>
+
+  <!-- 4 Flywheel Cards -->
+  <!-- Part 1 -->
+  <rect x="30" y="114" width="210" height="232" rx="12" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="1.6"/>
+  <rect x="30" y="114" width="210" height="50" rx="12" fill="#1E3A8A"/>
+  <rect x="30" y="148" width="210" height="16" fill="#1E3A8A"/>
+  <text x="135" y="136" font-size="11" font-weight="700" fill="#BFDBFE" text-anchor="middle">第一部分｜Ch 1–7（7 條）</text>
+  <text x="135" y="156" font-size="15.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">起念・創業團隊</text>
+  <text x="46" y="190" font-size="12" font-weight="700" fill="#051C2C">從瘋狂想法到結伴同行</text>
+  <text x="46" y="214" font-size="11.2" fill="#475569">• 信任是最好的基石</text>
+  <text x="46" y="234" font-size="11.2" fill="#475569">• 預備、射擊、瞄準</text>
+  <text x="46" y="254" font-size="11.2" fill="#475569">• 真實勝過完美</text>
+  <text x="46" y="274" font-size="11.2" fill="#475569">• 成功，由你定義</text>
+  <text x="46" y="294" font-size="11.2" fill="#475569">• 欲速獨行，求遠結伴</text>
+  <rect x="44" y="310" width="182" height="24" rx="6" fill="#DBEAFE"/>
+  <text x="135" y="326" font-size="10.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">破除「總有一天」藉口</text>
+
+  <!-- Arrow -->
+  <polygon points="244,224 256,224 256,216 268,230 256,244 256,236 244,236" fill="#D97706"/>
+
+  <!-- Part 2 -->
+  <rect x="272" y="114" width="210" height="232" rx="12" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.6"/>
+  <rect x="272" y="114" width="210" height="50" rx="12" fill="#0284C7"/>
+  <rect x="272" y="148" width="210" height="16" fill="#0284C7"/>
+  <text x="377" y="136" font-size="11" font-weight="700" fill="#E0F2FE" text-anchor="middle">第二部分｜Ch 8–19（12 條）</text>
+  <text x="377" y="156" font-size="15.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">破局・打造品牌</text>
+  <text x="288" y="190" font-size="12" font-weight="700" fill="#051C2C">從信任危機到平台定位</text>
+  <text x="288" y="214" font-size="11.2" fill="#475569">• 好名聲滴水成河</text>
+  <text x="288" y="234" font-size="11.2" fill="#475569">• 神秘創造歷史</text>
+  <text x="288" y="254" font-size="11.2" fill="#475569">• 單次連接指數級效應</text>
+  <text x="288" y="274" font-size="11.2" fill="#475569">• 兩隻耳朵一張嘴</text>
+  <text x="288" y="294" font-size="11.2" fill="#475569">• 人生是一場給予競賽</text>
+  <rect x="286" y="310" width="182" height="24" rx="6" fill="#E0F2FE"/>
+  <text x="377" y="326" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">小眾經典勝過爆款</text>
+
+  <!-- Arrow -->
+  <polygon points="486,224 498,224 498,216 510,230 498,244 498,236 486,236" fill="#D97706"/>
+
+  <!-- Part 3 -->
+  <rect x="514" y="114" width="210" height="232" rx="12" fill="#F8FAFC" stroke="#051C2C" stroke-width="1.6"/>
+  <rect x="514" y="114" width="210" height="50" rx="12" fill="#051C2C"/>
+  <rect x="514" y="148" width="210" height="16" fill="#051C2C"/>
+  <text x="619" y="136" font-size="11" font-weight="700" fill="#CBD5E1" text-anchor="middle">第三部分｜Ch 20–29（10 條）</text>
+  <text x="619" y="156" font-size="15.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">成勢・社區文化</text>
+  <text x="530" y="190" font-size="12" font-weight="700" fill="#051C2C">體驗設計與長期影響力</text>
+  <text x="530" y="214" font-size="11.2" fill="#475569">• 不要真實要超越現實</text>
+  <text x="530" y="234" font-size="11.2" fill="#475569">• 創造歷史不怕犯錯</text>
+  <text x="530" y="254" font-size="11.2" fill="#475569">• 成就更多領導者</text>
+  <text x="530" y="274" font-size="11.2" fill="#475569">• 珍惜錯誤（隱藏意圖）</text>
+  <text x="530" y="294" font-size="11.2" fill="#475569">• 社交塑造與家宴引擎</text>
+  <rect x="528" y="310" width="182" height="24" rx="6" fill="#E2E8F0"/>
+  <text x="619" y="326" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">無 Wi-Fi 卻更好連結</text>
+
+  <!-- Arrow -->
+  <polygon points="728,224 740,224 740,216 752,230 740,244 740,236 728,236" fill="#D97706"/>
+
+  <!-- Part 4 Highlighted -->
+  <rect x="756" y="114" width="174" height="232" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <rect x="756" y="114" width="174" height="50" rx="12" fill="#D97706"/>
+  <rect x="756" y="148" width="174" height="16" fill="#D97706"/>
+  <text x="843" y="136" font-size="11" font-weight="700" fill="#FEF3C7" text-anchor="middle">第四部分｜Ch 30–37</text>
+  <text x="843" y="156" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">落地・收購雪山</text>
+  <text x="770" y="190" font-size="11.5" font-weight="700" fill="#92400E">8 條頂峰收官法則</text>
+  <text x="770" y="214" font-size="11" fill="#334155">• 飛船沒有後視鏡</text>
+  <text x="770" y="234" font-size="11" fill="#334155">• 執行比想法重要</text>
+  <text x="770" y="254" font-size="11" fill="#334155">• 結盟核心推動外圍</text>
+  <text x="770" y="274" font-size="11" fill="#334155">• 決定性多米諾骨牌</text>
+  <text x="770" y="294" font-size="11" fill="#334155">• 壓力成就鑽石</text>
+  <rect x="768" y="310" width="150" height="24" rx="6" fill="#FDE68A"/>
+  <text x="843" y="326" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">成功之路永遠在建</text>
+
+  <!-- Bottom ribbon -->
+  <rect x="30" y="364" width="900" height="40" rx="8" fill="#0F172A"/>
+  <text x="480" y="388" font-size="11.5" font-weight="700" fill="#FBBF24" text-anchor="middle">貫穿信條：「如果你不害怕，這段素材就拍不成電影。」＋「只要你不放棄嘗試，就永遠不會失敗。」</text>
+</svg>

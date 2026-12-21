@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="400" rx="14" fill="#FFFFFF"/>
+  <text x="40" y="38" font-size="12" font-weight="700" fill="#D97706" letter-spacing="1">BCG 2×2 矩陣｜成熟人際關係的「距離 × 態度」定位（第 2 章核心模型）</text>
+
+  <!-- Grid Origin (480, 212) -->
+  <!-- Background quadrants -->
+  <rect x="120" y="64" width="356" height="146" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2"/>
+  <rect x="484" y="64" width="356" height="146" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <rect x="120" y="218" width="356" height="146" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="484" y="218" width="356" height="146" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+
+  <!-- Axis Labels -->
+  <text x="480" y="56" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">高投入・主動連結（關心與慈悲）</text>
+  <text x="480" y="384" font-size="11.5" font-weight="800" fill="#64748B" text-anchor="middle">低投入・保持抽離（靜默與獨處）</text>
+  <text x="108" y="214" font-size="11" font-weight="800" fill="#64748B" text-anchor="end">邊界模糊</text>
+  <text x="852" y="214" font-size="11" font-weight="800" fill="#051C2C">邊界清晰</text>
+
+  <!-- Q Top-Left: 過度糾纏 / 擔心 -->
+  <text x="142" y="92" font-size="12" font-weight="800" fill="#991B1B">過度糾纏（情緒內耗區）</text>
+  <text x="142" y="116" font-size="11.5" fill="#475569">• 以「擔心」包裝期待，強加意志</text>
+  <text x="142" y="136" font-size="11.5" fill="#475569">• 怕被討厭，委屈自己當「好孩子」</text>
+  <text x="142" y="156" font-size="11.5" fill="#475569">• 說「我好不容易…」追求回報</text>
+  <text x="142" y="182" font-size="11" font-weight="700" fill="#B91C1C">風險：線團打死結，雙方喘不過氣</text>
+
+  <!-- Q Top-Right: 目標象限！若即若離的成熟關心 -->
+  <rect x="698" y="76" width="128" height="22" rx="11" fill="#D97706"/>
+  <text x="762" y="91" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">★ 理想實踐區</text>
+  <text x="506" y="94" font-size="12.5" font-weight="800" fill="#92400E">若即若離・真誠關心</text>
+  <text x="506" y="118" font-size="11.5" fill="#0F172A">• 把「擔心」轉為不求回報的「關心」</text>
+  <text x="506" y="138" font-size="11.5" fill="#0F172A">• 傾聽關鍵：理解（Understand）≠ 同意</text>
+  <text x="506" y="158" font-size="11.5" fill="#0F172A">• 找共同點（「你和我相同」）生出慈悲</text>
+  <text x="506" y="182" font-size="11" font-weight="700" fill="#92400E">節奏：70歲以上月聯／80歲以上週聯</text>
+
+  <!-- Q Bottom-Left: 冷漠疏離 -->
+  <text x="142" y="246" font-size="12" font-weight="800" fill="#475569">漠不關心・無意義爭論</text>
+  <text x="142" y="270" font-size="11.5" fill="#475569">• 執著「只有我的做法才正確」</text>
+  <text x="142" y="290" font-size="11.5" fill="#475569">• 在小事上硬碰硬引發摩擦火花</text>
+  <text x="142" y="310" font-size="11.5" fill="#475569">• 家人互不聯絡、各自生活</text>
+  <text x="142" y="336" font-size="11" font-weight="700" fill="#64748B">風險：家族線團徹底散開</text>
+
+  <!-- Q Bottom-Right: 有意識關閉 Off -->
+  <text x="506" y="246" font-size="12" font-weight="800" fill="#1E3A8A">策略性「關閉 Off」與留白</text>
+  <text x="506" y="270" font-size="11.5" fill="#334155">• 適時暫停社交，培養獨立生存力</text>
+  <text x="506" y="290" font-size="11.5" fill="#334155">• 不踏入「他人的領地」強求對方</text>
+  <text x="506" y="310" font-size="11.5" fill="#334155">• 將「批判的人」與「內容」分開看</text>
+  <text x="506" y="336" font-size="11" font-weight="700" fill="#1E3A8A">功用：為內心充電、避免怨恨耗損</text>
+
+  <!-- Arrow from TL to TR -->
+  <path d="M446 138 L500 138" fill="none" stroke="#D97706" stroke-width="3"/>
+  <polygon points="503,138 493,132 493,144" fill="#D97706"/>
+</svg>

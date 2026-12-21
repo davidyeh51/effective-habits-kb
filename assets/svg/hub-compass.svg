@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="440" rx="16" fill="#F8FAFC"/>
+  <rect x="20" y="20" width="920" height="400" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="48" y="56" font-size="11" font-weight="700" fill="#D97706" letter-spacing="1.5">EXTENSIBLE FRAMEWORK • 高效習慣知識庫總架構</text>
+  <text x="48" y="82" font-size="20" font-weight="800" fill="#051C2C">雙引擎核心（內在穩態 × 外在突破）＋ 三大預留擴充模組</text>
+  <line x1="48" y1="96" x2="912" y2="96" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Axes -->
+  <line x1="480" y1="118" x2="480" y2="394" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <line x1="60" y1="264" x2="900" y2="264" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <text x="480" y="114" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">外在突破・高格局影響</text>
+  <text x="480" y="408" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">內在穩態・日常微習慣</text>
+  <text x="64" y="256" font-size="11" font-weight="700" fill="#475569">個人修練</text>
+  <text x="896" y="256" font-size="11" font-weight="700" fill="#475569" text-anchor="end">團隊與家庭系統</text>
+
+  <!-- Q1: BK01 Published (Bottom-Left) -->
+  <rect x="86" y="282" width="356" height="102" rx="10" fill="#051C2C"/>
+  <rect x="86" y="282" width="8" height="102" rx="4" fill="#D97706"/>
+  <text x="112" y="308" font-size="11" font-weight="700" fill="#FBBF24">BK01｜已上線・14 頁簡報</text>
+  <text x="112" y="334" font-size="17" font-weight="800" fill="#FFFFFF">《每天更新1%的自己》</text>
+  <text x="112" y="356" font-size="12" fill="#CBD5E1">名取芳彥｜100 個佛學微練習・80% 負荷原則</text>
+  <text x="112" y="373" font-size="11" fill="#94A3B8">從放手、邊界、傾聽走向當下心靈安寧</text>
+
+  <!-- Q2: BK02 Published (Top-Right) -->
+  <rect x="518" y="132" width="356" height="108" rx="10" fill="#1E3A8A"/>
+  <rect x="518" y="132" width="8" height="108" rx="4" fill="#38BDF8"/>
+  <text x="544" y="158" font-size="11" font-weight="700" fill="#7DD3FC">BK02｜已上線・14 頁簡報</text>
+  <text x="544" y="184" font-size="17" font-weight="800" fill="#FFFFFF">《不做小計劃》37 條人生法則</text>
+  <text x="544" y="206" font-size="12" fill="#DBEAFE">比斯諾等 4 人｜預備射擊瞄準・家宴社群飛輪</text>
+  <text x="544" y="224" font-size="11" fill="#BFDBFE">從 20 人滑雪屋到 4,000 萬美元收購雪山</text>
+
+  <!-- Q3: BK03 Reserved (Bottom-Right) -->
+  <rect x="518" y="282" width="172" height="102" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <text x="534" y="308" font-size="10.5" font-weight="700" fill="#64748B">BK03｜預留擴充</text>
+  <text x="534" y="332" font-size="13.5" font-weight="800" fill="#334155">高效能人士的</text>
+  <text x="534" y="350" font-size="13.5" font-weight="800" fill="#334155">8個活力法則</text>
+  <text x="534" y="370" font-size="10.5" fill="#64748B">身心能量管理</text>
+
+  <!-- Q4: BK05 Reserved (Bottom-Right-2) -->
+  <rect x="702" y="282" width="172" height="102" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <text x="718" y="308" font-size="10.5" font-weight="700" fill="#64748B">BK05｜預留擴充</text>
+  <text x="718" y="332" font-size="13.5" font-weight="800" fill="#334155">成功者的</text>
+  <text x="718" y="350" font-size="13.5" font-weight="800" fill="#334155">互利方程</text>
+  <text x="718" y="370" font-size="10.5" fill="#64748B">正和協作網絡</text>
+
+  <!-- Q5: BK04 Reserved (Top-Left) -->
+  <rect x="86" y="132" width="356" height="108" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <text x="112" y="158" font-size="10.5" font-weight="700" fill="#64748B">BK04｜預留擴充（原典已在 Obsidian 目錄）</text>
+  <text x="112" y="185" font-size="16" font-weight="800" fill="#334155">《10倍成長思維》丹．蘇利文</text>
+  <text x="112" y="207" font-size="12" fill="#475569">專注高槓桿目標・淘汰 80% 低價值事務</text>
+  <text x="112" y="226" font-size="10.5" fill="#64748B">＋ 管理者可於後台隨時新增 BK06+</text>
+
+  <!-- Center Node -->
+  <circle cx="480" cy="264" r="34" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="480" y="261" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">168 hrs</text>
+  <text x="480" y="276" font-size="9.5" font-weight="700" fill="#FEF3C7" text-anchor="middle">家庭實踐</text>
+</svg>

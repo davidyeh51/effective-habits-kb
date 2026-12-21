@@ -1,0 +1,26 @@
+-- =====================================================================
+-- 高效習慣知識庫 (hhkb_*) — 已部署至 Supabase 專案 cowljafosekwvxithwjd
+-- 安全架構：
+--   • 全部 5 張資料表啟用 RLS 並撤銷 anon/authenticated 直讀直寫權限
+--   • 所有資料存取透過 SECURITY DEFINER RPC 驗證 Google JWT email 白名單
+--   • 主管理者 davidyeh51@gmail.com 鎖定為 admin，無法誤停用或降級
+-- =====================================================================
+
+-- Tables:
+--   public.hhkb_members   (Google 帳號白名單與角色)
+--   public.hhkb_books     (可擴充書籍單元註冊表：BK01–BK02 已上線、BK03–BK05 預留擴充)
+--   public.hhkb_notes     (家庭共讀筆記與行動承諾)
+--   public.hhkb_bookmarks (個人投影片重點頁書籤)
+--   public.hhkb_habits    (168 hrs 家庭習慣打卡追蹤)
+
+-- RPCs (authenticated only):
+--   hhkb_bootstrap()
+--   hhkb_add_note(p_book_code, p_slide_num, p_category, p_title, p_content)
+--   hhkb_delete_note(p_id)
+--   hhkb_toggle_bookmark(p_book_code, p_slide_num, p_label)
+--   hhkb_add_habit(p_book_code, p_habit_title, p_frequency)
+--   hhkb_toggle_habit_date(p_id, p_date)
+--   hhkb_delete_habit(p_id)
+--   hhkb_admin_upsert_member(p_email, p_label, p_role, p_active)
+--   hhkb_admin_upsert_book(...)
+--   hhkb_admin_delete_book(p_code)

@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BK02｜《不做小計劃：成就大事的37條人生法則》10 分鐘麥肯錫導讀簡報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body data-book-code="BK02">
+
+  <!-- Toolbar -->
+  <header class="deck-bar">
+    <div class="deck-bar-left">
+      <a class="deck-back" href="../index.html">← 回知識庫首頁</a>
+      <span class="deck-code-pill" style="background:#0284C7">BK02</span>
+      <span class="deck-name">《不做小計劃：成就大事的37條人生法則》10 分鐘導讀</span>
+    </div>
+    <div class="deck-bar-right">
+      <div id="timerBox" class="timer-box">
+        <span>⏱</span>
+        <span id="timerDisplay">10:00</span>
+        <button id="timerToggle" type="button">開始</button>
+        <button id="timerReset" type="button">重置</button>
+      </div>
+      <button id="notesBtn" class="tb-btn" type="button">📝 講稿(N)</button>
+      <button id="overviewBtn" class="tb-btn" type="button">⊞ 總覽(G)</button>
+      <button id="searchBtn" class="tb-btn" type="button">🔍 搜尋(/)</button>
+      <button id="bookmarkBtn" class="tb-btn" type="button">☆ 書籤</button>
+      <button id="printBtn" class="tb-btn" type="button">🖨 PDF</button>
+      <button id="fsBtn" class="tb-btn" type="button">⛶ 全螢幕</button>
+    </div>
+  </header>
+  <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+
+  <!-- Stage -->
+  <main class="deck-stage">
+
+    <!-- P01: Cover -->
+    <section class="slide cover active">
+      <div class="cover-grid">
+        <div>
+          <span class="cover-kicker">高效習慣知識庫 ・ BK02 ・ 麥肯錫 10 分鐘導讀</span>
+          <h1>不做小計劃：<br>成就大事的 37 條人生法則</h1>
+          <div class="cover-sub">【美】埃利奧特·比斯諾、佈雷特·列韋、傑夫·羅森塔爾、傑里米·施瓦茨 著</div>
+          <div class="cover-claim">核心主張：世界太大，容不下小計劃；以信任建立社群、以行動校準方向，在不確定中完成看似不可能的長期事業。</div>
+          <div class="cover-meta">
+            <span>📑 共 14 頁（含 37 條完整速查表）</span>
+            <span>🎨 5 張原創重繪向量 SVG</span>
+            <span>📚 中信出版集團（2026年10月版）</span>
+            <span>🏔 Summit 頂峰社區真實歷程</span>
+          </div>
+        </div>
+        <div class="cover-img-wrap">
+          <img src="../assets/img/bk02-cover.jpg" alt="《不做小計劃》原書封面">
+        </div>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>這本書記錄四位普通年輕人如何在 2008 經濟大衰退中，從零打造「頂峰（Summit）」全球創客社群並收購保德山的 37 條實戰法則。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>英文原名《Make No Small Plans》，開篇引用瑪格麗特·惠特利名言：「世界並不是通過逐個改變個人而改變的，而是當懷抱共同事業與願景的人結成關係網絡時才會改變。」全書約 114 千字，分四大部分共 37 章。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>我們先透過一張架構圖，看 37 條法則如何組成「起念→破局→成勢→落地」的四大飛輪。</div>
+      </div>
+    </section>
+
+    <!-- P02: Book Architecture (SVG 1) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">全書架構圖</span>
+            <span class="badge-type">版型 3｜結合論法</span>
+          </div>
+          <span class="slide-num-pill">P02 / 14</span>
+        </div>
+        <h2 class="action-title">全書四大部分 37 條法則，構成「起念→破局→成勢→落地」的社群事業飛輪</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk02-architecture.svg" alt="《不做小計劃》四大部分37條法則飛輪架構">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》目錄與第一至第四部分整理（點圖可放大檢視）</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>全書以真實時間軸推進：第一部分 7 條講起念與團隊，第二部分 12 條講破局與品牌，第三部分 10 條講體驗與文化，第四部分 8 條講執行與雪山收購。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>兩句貫穿全書的精神信條：「如果你不害怕，這段素材就拍不成電影」與尾聲的「只要你不放棄嘗試，就永遠不會失敗」。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>先看最震撼的硬數據——5 年內他們如何從 20 人滑雪屋成長 70 倍到 1,400 人遊輪，最終收購 4,000 萬美元的雪山？</div>
+      </div>
+    </section>
+
+    <!-- P03: Growth Timeline (SVG 2) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">實證數據總覽</span>
+            <span class="badge-type">版型 1｜一對一論法</span>
+          </div>
+          <span class="slide-num-pill">P03 / 14</span>
+        </div>
+        <h2 class="action-title">從 20 人滑雪屋起步，5 年內聚會規模擴張 70 倍並完成 4,000 萬美元雪山收購</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk02-growth-timeline.svg" alt="2008至2013頂峰社區成長與保德山收購時間軸">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 4–37 章真實數字（單位：美元；2008–2013）</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「不做小計劃」不是空喊口號，而是每一次都把格局往上推一倍的實證曲線。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>2008.04 阿爾塔滑雪屋只有 9 間臥室接待約 20 人；2008 秋雷曼破產期間照辦墨西哥 60 人活動；2009.04 阿斯彭募得 25 萬美元公益款；2010.05 DC10 達 500 人；2011.04 海上頂峰飆升至 1,400 人；2011 夏逆勢縮回馬里布每週二次 100 人家宴；2013.04.24 在帳戶僅 100 萬美元的起點下完成 4,000 萬美元保德山交割。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來我們逐部分拆解關鍵法則，先從第一部分「起念」開始。</div>
+      </div>
+    </section>
+
+    <!-- P04: Part 1 (Ch1-7) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第一部分｜起念（Ch 1–7）</span>
+            <span class="badge-type">版型 4｜連鎖論法</span>
+          </div>
+          <span class="slide-num-pill">P04 / 14</span>
+        </div>
+        <h2 class="action-title">破除「總有一天」的藉口：先「預備、射擊、瞄準」，再用真實與結伴建立信任基石</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card royal">
+            <h3>Ch1–2｜信任與超越自我</h3>
+            <ul>
+              <li>2007 年 4 人背景平庸：大學退學生、房仲、梅西百貨職員、日薪 $8 美元的朋克樂手。</li>
+              <li><strong>關鍵轉折：</strong>電話屢遭拒絕，反而點醒埃利奧特「不是對方不好，是<strong>格局還不夠大</strong>」。</li>
+              <li>舊規則在大衰退中碎裂，反而是新團隊定義新規則的窗口。</li>
+            </ul>
+          </div>
+          <div class="card amber">
+            <h3>Ch3–4｜先行動，真實勝完美</h3>
+            <ul>
+              <li><strong>預備、射擊、瞄準：</strong>與其空想完美名單，先列出想共度的創業者（TOMS 等）立即邀請。</li>
+              <li><strong>惡搞卡片破冰：</strong>阿爾塔首場活動啤酒買不夠、陌生人合住；餐廳一張「著裝不符」惡搞卡引爆笑聲，掃空尷尬。</li>
+              <li><strong>品牌命名：</strong>記者問活動叫什麼，埃利奧特瞄了北面外套袖子脫口而出「<strong>頂峰系列</strong>」。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>Ch5–7｜定義成功與結伴同行</h3>
+            <ul>
+              <li><strong>成功由你定義：</strong>「總有一天」這句話有毒，會把夢想直接帶進墳墓。</li>
+              <li><strong>欲速獨行，求遠結伴：</strong>時間與共事像濕水泥般澆築信任。</li>
+              <li><strong>篩選夥伴法：</strong>用非傳統創意測試（懷舊音樂對嘴短片）找到同樣無畏、互補的長期搭檔。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">一句話總結：經濟低迷時各項開支反而降低、人才更易匯聚；不要等「正確的時機」才跳躍，那個時機可能永遠不會來。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 1–7 章</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>起步階段最重要的不是完美商業計畫，而是敢於射擊後再瞄準的勇氣與互補的核心搭檔。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>作者也特別感謝媽媽瑪戈在關鍵時刻幫忙訂下阿爾塔滑雪屋；而在墨西哥卡門海灘面對客人抱怨合住時，他們堅持「夏令營精神」，後來反而讓陌生創業者成為摯友。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>然而迅速成功也埋下危機——第 8 章他們因一封用詞欠妥的郵件差點毀掉所有信任，我們看他們如何在第二部分「破局」。</div>
+      </div>
+    </section>
+
+    <!-- P05: Part 2A (Ch8-14) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第二部分｜破局（Ch 8–14）</span>
+            <span class="badge-type">版型 5｜麥肯錫論法</span>
+          </div>
+          <span class="slide-num-pill">P05 / 14</span>
+        </div>
+        <h2 class="action-title">遭遇信任危機後，他們靠「主動爭取機會＋神秘故事＋指數連接」反轉打造品牌</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:16%">破局階段</th>
+              <th style="width:28%">遭遇難題 / 關鍵轉機</th>
+              <th style="width:32%">採取的核心法則與行動</th>
+              <th style="width:24%">量化 / 策略結果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. 信任危機</strong><br>(Ch 8)</td>
+              <td>為衝阿斯彭瑞吉酒店門票發出不妥郵件，失去大量舊客；蕾蒙威贊助從 <strong>$10 萬</strong>砍到 <strong>$2,000</strong>＋4 隻錶。</td>
+              <td>深刻反思「<strong>好名聲滴水成河，毀之則傾盆而下</strong>」；改採「家人與朋友」口耳推薦策略重建關係網。</td>
+              <td>2 個月內全力填滿 100+ 席位、面對財務壓力不退縮。</td>
+            </tr>
+            <tr>
+              <td><strong>2. 主動接球</strong><br>(Ch 9–11)</td>
+              <td>母親瑪戈從朋友聚會傳來白宮團隊的意外機會（奧巴馬就任初期）。</td>
+              <td><strong>機會不期而至</strong>，該接的電話就接；不僱傳統公關，以「<strong>神秘創造歷史</strong>」親自策劃超預期體驗日。</td>
+              <td>美捷步 CEO 等群英雲集白宮早餐會，品牌聲望躍升。</td>
+            </tr>
+            <tr>
+              <td><strong>3. 指數連接</strong><br>(Ch 12–13)</td>
+              <td>阿斯彭現場氛圍格格不入（下午 2 點對穿浴袍科技人跳火舞）。</td>
+              <td><strong>單次連接帶來指數級效應</strong>（透過伊麗莎白引薦連結科技與公益）；懂聆聽識俊傑，迅速修正體驗。</td>
+              <td>首度為聯合國基金會募得 <strong>$25 萬美元</strong>，公益＋獲利雙贏。</td>
+            </tr>
+            <tr>
+              <td><strong>4. 平台轉型</strong><br>(Ch 14–15)</td>
+              <td>克林頓基金會演講費仍差 <strong>$15 萬美元</strong>缺口；決定邀名廚科利基奧辦全素盛宴。</td>
+              <td>把「頂峰系列」改名為「<strong>頂峰（Summit）</strong>」，從辦活動升級為「以領導力、合作、善意為基石的平台」。</td>
+              <td>成功在紐約闖出名堂，<strong>幸運眷顧勇者</strong>。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout navy">核心洞見：只做到「還行」比沒辦還糟——賭上信用就必須「超乎期待承諾，再交付超出預期的結果」。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 8–15 章</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>名聲建立極慢、崩潰極快；真正的破局是把危機當成定位升級的催化劑。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>蕾蒙威手錶贊助從 10 萬一路跌到 2,000 美元＋4 隻手錶是全書非常誠實的創業低谷描寫；而白宮的機會甚至來自創辦人母親在聚會上的一個電話——證實「機會來自四面八方」。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>然而在紐約站穩後，他們發現一個讓人難堪的盲點數據：早期女性嘉賓占比不到 20%。我們來看下一頁的深度轉型。</div>
+      </div>
+    </section>
+
+    <!-- P06: Part 2B (Ch16-19) SVG 3 -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第二部分｜破局（Ch 16–19）</span>
+            <span class="badge-type">版型 6｜對立論法</span>
+          </div>
+          <span class="slide-num-pill">P06 / 14</span>
+        </div>
+        <h2 class="action-title">坦承「女性占比不到 20%」的數據盲點後，以傾聽、包容與給予重建長期護城河</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk02-listening-inclusion.svg" alt="女性占比不到20%與多聽少說轉型圖">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 16–19 章（烏干達／馬克·吐溫解開纜繩／種樹諺語）</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「兩隻耳朵一張嘴」不只是禮貌，而是用數據誠實照見同溫層並把空間讓出來的領導力。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>受《每週工作 4 小時》啟發，團隊買單程機票飛中美洲「解開纜繩」，強制打破舊公式；同時在烏干達探訪後覺悟「僅送背包與文具像是致命傷口貼創可貼」，開始思索如何用社群網絡直接解決問題。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>帶著更成熟、多元且有耐心的視角，團隊進入第三部分「成勢」：體驗設計與團隊文化如何指數放大？</div>
+      </div>
+    </section>
+
+    <!-- P07: Part 3A (Ch20-24) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第三部分｜成勢（Ch 20–24）</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P07 / 14</span>
+        </div>
+        <h2 class="action-title">靠「超越現實的想像、敢說妙計、成就更多領導者」，團隊從 4 人擴張至 18 人共創體</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card amber">
+            <h3>Ch20–21｜超越現實與不怕犯錯</h3>
+            <ul>
+              <li><strong>黃石俱樂部糖棚：</strong>不放過飛機鄰座的機會，意外推開私人度假村大門，催生「在山上建家園、讓社區住進來」的願景。</li>
+              <li><strong>DC10（500 人）：</strong>邀來 CNN 創辦人特德·特納、馬克·庫班，被媒體封為「<strong>青年商業領袖達沃斯</strong>」。</li>
+              <li><strong>信念：</strong>當你在創造歷史時，不必擔心犯錯。</li>
+            </ul>
+          </div>
+          <div class="card royal">
+            <h3>Ch22｜妙計大膽說出口</h3>
+            <ul>
+              <li><strong>環境激發創意：</strong>刻意選在阿姆斯特丹水上住宅進行頭腦風暴，因為「生活方式比業務發展更重要」。</li>
+              <li><strong>遊輪瘋狂構想：</strong>在擁擠船艙內大膽說出「租一整艘遊輪辦峰會」，就算不懂「不可抗力」法律術語也敢邊做邊學。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>Ch23–24｜文化與品牌身心合一</h3>
+            <ul>
+              <li><strong>資金緊缺更重文化：</strong>付完遊輪定金後緩衝現金歸零，沒有風投也能靠使命與文化吸引頂尖人才。</li>
+              <li><strong>團隊擴充至 18 人：</strong>納入核心女性合夥人制定準確策略，選擇在邁阿密<strong>同住一個屋簷下</strong>，延伸 4 人共處 1 萬小時的默契。</li>
+              <li><strong>長桌起源：</strong>一起吃飯掰麵包，日後延伸出 1/4 英里長桌容納 900 多人共餐。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">領導力升級：真正的領導者不求追隨者，而是成就更多能獨當一面的領導者（Ch 23）。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 20–24 章</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「成勢」來自三個槓桿：把目標拉到超越現實、敢說出聽起來荒唐的點子、並打造高度凝聚的共住團隊文化。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>DC10 前團隊根本沒有 10 年成長策略或商業計畫書，卻在每一次跨出舒適區後重新定義可能性的邊界。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>然而遊輪「海上頂峰」真的開航後，混亂接踵而至——下一頁看他們如何把錯誤化為文化，並在高峰後勇敢「縮小規模」。</div>
+      </div>
+    </section>
+
+    <!-- P08: Part 3B (Ch25-29) SVG 4 -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第三部分｜成勢（Ch 25–29）</span>
+            <span class="badge-type">版型 7｜比較論法</span>
+          </div>
+          <span class="slide-num-pill">P08 / 14</span>
+        </div>
+        <h2 class="action-title">海上頂峰沒有 Wi-Fi 反而讓連結更深；縮回馬里布百人家宴則意外鑄成最強關係引擎</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk02-dinner-engine.svg" alt="大規模峰會vs馬里布百人家宴比較文氏圖">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 25–29 章（沒有退出套現策略・珍惜錯誤・馬里布每週二次百人家宴）</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>兩場規模差 14 倍的活動（1,400 人 vs. 100 人）共享同一套核心價值：拿掉手機干擾、珍惜意外、以及建立真實歸屬感。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>第 26 章遊輪開幕時 120×80 英尺的「不做小計劃」巨幅橫幅拉起時賓客還沒到齊，但他們學會「<strong>珍惜錯誤，視其為隱藏的意圖</strong>」——信條由此誕生：「我們要去的地方沒有無線網絡，但保證更好的連接。」而馬里布家宴則讓大家第一次體會到「永久的家」有多重要，直接開啟收購雪山的篇章。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來進入全書最扣人心弦的第四部分「落地」：他們如何在僅有 100 萬美元流動資金時，接下 4,000 萬美元收購保德山的終極考驗？</div>
+      </div>
+    </section>
+
+    <!-- P09: Part 4A (Ch30-33) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第四部分｜落地（Ch 30–33）</span>
+            <span class="badge-type">版型 4｜連鎖論法</span>
+          </div>
+          <span class="slide-num-pill">P09 / 14</span>
+        </div>
+        <h2 class="action-title">宇宙飛船沒有後視鏡：敢在機會出現時投入，並以「結盟核心」撬動外圍共識</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-4">
+          <div class="card royal">
+            <h3>Ch30｜飛船無後視鏡</h3>
+            <p>一場原定 <strong>1 小時</strong>的週六咖啡會談聊了 <strong>8 小時</strong>，遇見創投格雷格，開啟保德山之門。</p>
+            <p><strong>法則：</strong>別錯過任何看似偶然的會面，你永遠不知道哪一次會改變一切。</p>
+          </div>
+          <div class="card sky">
+            <h3>Ch31｜時機就是現在</h3>
+            <p>36 小時後飛抵鹽湖城實地勘查。那座由傳奇醫師科巴貝於 1972 年建立的雪山開價：</p>
+            <div class="big-stat" style="color:#0284C7;font-size:26px">$4,000 萬</div>
+            <p><strong>法則：</strong>機會到來時，時機就對。</p>
+          </div>
+          <div class="card amber">
+            <h3>Ch32｜執行＞想法</h3>
+            <p>帳上僅約 <strong>$100 萬美元</strong>發薪水，無機構貸款，且在大衰退尾聲。</p>
+            <p><strong>對策：</strong>不退縮、先簽下 6 個月內籌 <strong>$2,000 萬定金</strong>的意向書，再把所有人搬進專案全力推進。</p>
+          </div>
+          <div class="card navy">
+            <h3>Ch33｜結盟核心</h3>
+            <p>塔霍湖「基地大本營」48 小時整座度假村搭建完畢，團隊配合如一體。</p>
+            <p><strong>秘訣：</strong>禁止群發社群貼文！只讓最核心支持者用<strong>一對一</strong>方式向外傳遞。</p>
+          </div>
+        </div>
+        <div class="callout">一句話總結：真正的造勢從來不是撒廣告買曝光，而是讓「最早的相信者」成為你最有溫度的故事講述者。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 30–33 章</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「落地」靠的是三個動作：抓住偶然會面、以超常執行力面對巨大資金缺口、以及精準「結盟核心」而非盲目群發。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>塔霍湖那場活動是團隊成熟度的分水嶺——再也不需要半夜瘋狂打電話找缺少的螺栓，48 小時完成整座度假村的組裝。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>最後我們重繪原書第 11 頁經典的「蜿蜒階梯」插圖，呈現推動收購交割的關鍵骨牌與死線壓力。</div>
+      </div>
+    </section>
+
+    <!-- P10: Part 4B (Ch34-37) SVG 5 -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第四部分｜落地（Ch 34–37）</span>
+            <span class="badge-type">版型 8｜原書插圖重繪</span>
+          </div>
+          <span class="slide-num-pill">P10 / 14</span>
+        </div>
+        <h2 class="action-title">找到理查德·布蘭森這張決定性骨牌，並在 4 月 24 日死線壓力下將社區動員成鑽石</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk02-staircase-domino.svg" alt="重繪原書p.11階梯與四張多米諾骨牌">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第 11 頁插圖向量重繪 × 第 34–37 章（2013.04.24 交割死線）</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「人們不一定信任你，但絕對信任自己的朋友與指標人物」；找到第一張多米諾骨牌，加上不可延期的死線，才能逼出奇蹟。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>在連續一週又一週不停歇接待賓客後，團隊意識到先前只要認為「還能延期」，就沒有 100% 投入；直到直升機飛過山頂、確認 4 月 24 日下午 5 點再無延期，整個社區才史無前例完成匯款與交割。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>讀到這裡，你可能會發現 BK01 與 BK02 像一陰一陽！下一頁我們做一張極有價值的「跨書對照表」。</div>
+      </div>
+    </section>
+
+    <!-- P11: Cross-book Comparison (BK01 vs BK02) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">跨書深度綜合對照</span>
+            <span class="badge-type">版型 7｜比較論法</span>
+          </div>
+          <span class="slide-num-pill">P11 / 14</span>
+        </div>
+        <h2 class="action-title">BK01「內求 1% 安寧」與 BK02「外闖大格局」互為陰陽，合起來才是完整高效習慣系統</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:16%">比較維度</th>
+              <th style="width:30%">BK01《每天更新 1% 的自己》</th>
+              <th style="width:30%">BK02《不做小計劃》</th>
+              <th style="width:24%">★ 兩書共通底層法則</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>能量方向</strong></td>
+              <td>向內修練・穩定心靈・減負留白</td>
+              <td>向外突破・放大夢想・社群連結</td>
+              <td>動靜皆需以<strong>清醒覺察</strong>為本</td>
+            </tr>
+            <tr>
+              <td><strong>行動節奏</strong></td>
+              <td>100 個小練習，<strong>每天 1%</strong>＋<strong>80% 負荷</strong>不跳閘</td>
+              <td><strong>預備、射擊、瞄準</strong>，拒絕「總有一天」</td>
+              <td><strong>先行動起來</strong>，用經驗修正方向</td>
+            </tr>
+            <tr>
+              <td><strong>面對失敗／錯誤</strong></td>
+              <td>無明自覺、可自我否定絕不自我厭惡</td>
+              <td><strong>珍惜錯誤</strong>，視之為「隱藏的意圖」</td>
+              <td>把挫敗轉化為<strong>升級階梯</strong></td>
+            </tr>
+            <tr>
+              <td><strong>人際與給予</strong></td>
+              <td>四攝（佈施・愛語・利行・同事）、理解≠同意</td>
+              <td>人生是<strong>給予的競賽</strong>、無手機家宴引擎</td>
+              <td><strong>真誠利他</strong>才能累積長久信任</td>
+            </tr>
+            <tr>
+              <td><strong>家庭團隊應用</strong></td>
+              <td>守住各自邊界、睡前一句暖心話、寫身心說明書</td>
+              <td>設定共同家庭大目標、固定每週餐桌深度對話</td>
+              <td><strong>穩住 80% 內核，大膽做大夢</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout">知識庫設計巧思：單看 BK01 容易過於保守安逸；單看 BK02 容易過度燃燒跳閘。雙書合體，才是可持續 10 年以上的家庭成長飛輪。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 高效習慣知識庫 BK01（名取芳彥）× BK02（比斯諾等 4 人）交叉萃取</span>
+        <span>雙引擎核心洞察</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>這兩本書完美互補——BK01 提供「不跳閘的穩態底盤」，BK02 提供「不斷升維的成長引擎」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>未來我們再擴充 BK03《8 個活力法則》、BK04《10 倍成長思維》與 BK05《成功者的互利方程》時，也會持續納入這個跨書對照體系。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來用一頁脈絡矩陣收束《不做小計劃》四部分的因果疊加邏輯。</div>
+      </div>
+    </section>
+
+    <!-- P12: Chapter Flow Synthesis -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">章節脈絡總覽</span>
+            <span class="badge-type">版型 5｜麥肯錫論法</span>
+          </div>
+          <span class="slide-num-pill">P12 / 14</span>
+        </div>
+        <h2 class="action-title">四部分並非獨立故事集，而是「信任→品牌→歸屬→資產」的因果複利疊加</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:15%">邏輯維度</th>
+              <th style="width:21.25%">第一部分 起念 (1–7)</th>
+              <th style="width:21.25%">第二部分 破局 (8–19)</th>
+              <th style="width:21.25%">第三部分 成勢 (20–29)</th>
+              <th style="width:21.25%">第四部分 落地 (30–37)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>核心問題</strong></td>
+              <td>沒經驗、沒錢、沒資源怎麼起頭？</td>
+              <td>犯錯失信、同溫層盲點怎麼翻盤？</td>
+              <td>規模暴衝後如何不丟掉初心與溫度？</td>
+              <td>面對 40 倍資金缺口怎麼真的交割？</td>
+            </tr>
+            <tr>
+              <td><strong>核心槓桿</strong></td>
+              <td>預備射擊瞄準 × 真實 × 結伴互補</td>
+              <td>神秘體驗 × 多聽少說 × 給予競賽</td>
+              <td>超越現實 × 共住文化 × 百人家宴</td>
+              <td>結盟核心 × 關鍵骨牌 × 死線壓力</td>
+            </tr>
+            <tr>
+              <td><strong>疊加資產<br>（支撐下部）</strong></td>
+              <td>建立 4 人核心信任團隊</td>
+              <td>累積高信譽平台與多元社群</td>
+              <td>凝結出「家與歸屬感」的渴望</td>
+              <td>永久家園保德山與不敗信心</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout navy">尾聲深刻提醒：創業與圓夢永遠面對「資本 vs. 責任」的兩難——有了信任你的投資人與夥伴，就更要扛起責任、絕不輕言放棄。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》第一至第四部分與尾聲整合</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>如果沒有第一部分的真實信任，就撐不過第二部分的郵件危機；沒有第三部分的家宴歸屬感，就不會產生第四部分買一座山的終極夢想。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>作者也在書末提醒「幕後沉悶的工作同樣關鍵」——年輕時靠熱血喊「如果不害怕就拍不成電影」，成熟後更要重視紀律、溝通與系統性執行。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>來到總結頁：濃縮全書 4 個核心原則，並定下一個家庭團隊本週就能執行的具體行動。</div>
+      </div>
+    </section>
+
+    <!-- P13: Summary & Action -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">全書總結與落地行動</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P13 / 14</span>
+        </div>
+        <h2 class="action-title">帶走 4 條頂峰核心法則，並從「每週一次無手機家庭共餐」啟動關係引擎</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card royal">
+            <h3>全書 4 個最值得記住的法則</h3>
+            <ul>
+              <li><strong>① 預備、射擊、瞄準：</strong>「總有一天」有毒；先跨出真實的一步，再根據回饋校準方向。</li>
+              <li><strong>② 兩隻耳朵一張嘴：</strong>勇於用數據揭開盲點（如女性占比 &lt;20%），把空間讓給不同視角。</li>
+              <li><strong>③ 珍惜錯誤，視之為隱藏的意圖：</strong>沒有 Wi-Fi 的混亂反而創造更好的連結，失敗是文化素材。</li>
+              <li><strong>④ 結盟核心＋關鍵骨牌＋死線：</strong>先贏得最核心的一對一信任，用明確截止日逼出全力動員。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>★ 家庭團隊本週立刻執行的 1 件事</h3>
+            <div class="big-stat">每週 1 場</div>
+            <p style="font-size:14px;font-weight:700;color:#FFFFFF;margin-bottom:8px">無手機・深度對話的「家庭小家宴」</p>
+            <ul>
+              <li>參考馬里布家宴引擎：固定一晚放下手機（無 Wi-Fi 更好連結）。</li>
+              <li>每人輪流分享一個「聽起來有點瘋狂但想試的大計劃」＋本週遇到的一個錯誤與收穫。</li>
+              <li>已預置於首頁「<strong>168 hrs 習慣打卡</strong>」，可直接勾選追蹤！</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">延伸思考題：如果不用害怕失敗、也不看後視鏡，我們家在未來 3 年內最想大膽說出口的「一個大計劃」是什麼？誰是第一張多米諾骨牌？</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃》全書精華萃取</span>
+        <span>BK02｜比斯諾等 4 人</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「餐桌」是人類最古老也最強大的關係引擎；先在自家餐桌啟動「無手機深度對話」與「大膽談夢想」，就能把本書精髓落地。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>把這個習慣跟 BK01 的「睡前對家人說一句暖心話」搭配，就能同時兼顧溫暖與格局。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>最後一頁提供完整的「37 條人生法則速查表」，全數 37 章標題一次收齊，方便隨時搜尋與引用！</div>
+      </div>
+    </section>
+
+    <!-- P14: Appendix All 37 Rules -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">附錄｜37 條人生法則全收錄</span>
+            <span class="badge-type">完整檢索速查表</span>
+          </div>
+          <span class="slide-num-pill">P14 / 14</span>
+        </div>
+        <h2 class="action-title">完整收錄四大部分全部 37 章人生法則，供家庭成員隨時查閱與全文搜尋</h2>
+      </div>
+      <div class="slide-body">
+        <div class="rules-compact">
+          <div class="rules-block">
+            <h4>第一部分｜起念：創業團隊（Ch 1–7）</h4>
+            <ol start="1">
+              <li>信任是最好的基石</li>
+              <li>超越自我</li>
+              <li>預備、射擊、瞄準</li>
+              <li>真實勝過完美</li>
+              <li>取長補短</li>
+              <li>成功，由你定義</li>
+              <li>欲速要獨行，求遠則結伴</li>
+            </ol>
+          </div>
+          <div class="rules-block">
+            <h4>第二部分｜破局：打造品牌（Ch 8–19）</h4>
+            <ol start="8">
+              <li>好名聲滴水成河，毀之則傾盆而下</li>
+              <li>機會不期而至</li>
+              <li>神秘創造歷史</li>
+              <li>企業文化助推策略</li>
+              <li>單次連接帶來指數級效應</li>
+              <li>懂聆聽，識俊傑</li>
+              <li>機會不會從天而降，要主動爭取</li>
+              <li>幸運眷顧勇者</li>
+              <li>解開纜繩，揚帆起航</li>
+              <li>兩隻耳朵一張嘴，便應多聽少說</li>
+              <li>小眾經典，非暢銷爆款</li>
+              <li>人生是一場給予的競賽，我們要贏</li>
+            </ol>
+          </div>
+          <div class="rules-block">
+            <h4>第三部分｜成勢：社區文化（Ch 20–29）</h4>
+            <ol start="20">
+              <li>不要真實，要超越現實</li>
+              <li>當你在創造歷史時，不必擔心犯錯</li>
+              <li>妙計大膽說出口</li>
+              <li>領導者不求追隨，要成就更多領導者</li>
+              <li>與品牌身心合一</li>
+              <li>貪多嚼不爛，慢慢嚼</li>
+              <li>珍惜錯誤，視其為隱藏的意圖</li>
+              <li>只要發生一次，便難以忘懷</li>
+              <li>改變視角從而改變觀點</li>
+              <li>社交塑造之藝術</li>
+            </ol>
+          </div>
+          <div class="rules-block p4">
+            <h4>第四部分｜落地：收購雪山（Ch 30–37）</h4>
+            <ol start="30">
+              <li>宇宙飛船沒有後視鏡</li>
+              <li>機會到來時，時機就對</li>
+              <li>執行比想法重要</li>
+              <li>結盟核心，方可推動外圍</li>
+              <li>成為「熟人經濟」百萬富翁</li>
+              <li>尋找那張決定成敗的多米諾骨牌</li>
+              <li>壓力成就鑽石</li>
+              <li>成功之路，永遠在建</li>
+            </ol>
+          </div>
+        </div>
+        <div class="callout navy">返回知識庫首頁可對這 37 條法則進行即時關鍵字檢索、收藏書籤與記錄家庭行動 → <a href="../index.html" style="color:#FBBF24;text-decoration:underline">回首頁</a> ｜ <a href="bk01-daily-1pct.html" style="color:#7DD3FC;text-decoration:underline">回顧 BK01《每天更新 1%》</a></div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《不做小計劃：成就大事的37條人生法則》完整 37 章標題原典收錄</span>
+        <span>BK02｜完成 10 分鐘導讀</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>全書 37 條法則已完整索引，點擊右上角「搜尋(/)」或回首頁搜尋即可一秒定位。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>未來 BK03–BK05 上線後，也可依相同規格產出 14 頁簡報與完整速查附錄，串接成完整的「高效習慣」家庭智庫。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>感謝參與本次導讀！歡迎回到首頁寫下你的「本週大計劃」或開啟家族習慣打卡。</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation Controls -->
+  <div class="nav-controls">
+    <button id="prevBtn" class="nav-btn" type="button">← 上一頁</button>
+    <span id="slideCounter" style="font-weight:800;font-variant-numeric:tabular-nums">1 / 14</span>
+    <span id="pacingHint" class="pacing-hint"></span>
+    <button id="nextBtn" class="nav-btn" type="button">下一頁 →</button>
+  </div>
+
+  <!-- Speaker Notes Drawer -->
+  <aside id="notesDrawer" class="notes-drawer" hidden>
+    <div class="notes-head">
+      <span>📝 三段式講者備忘稿</span>
+      <button id="notesClose" type="button">×</button>
+    </div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>⊞ 簡報總覽（共 14 頁）</h3>
+        <button type="button" data-close-modal="overviewModal">×</button>
+      </div>
+      <div class="modal-body"><div id="thumbGrid" class="thumb-grid"></div></div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>🔍 本簡報快速搜尋</h3>
+        <button type="button" data-close-modal="searchModal">×</button>
+      </div>
+      <div class="modal-body">
+        <input id="deckSearchInput" class="deck-search-input" type="search" placeholder="輸入關鍵字跳轉對應頁碼…">
+        <div id="deckSearchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" type="button">×</button>
+    <img id="lightboxImg" src="" alt="SVG 放大檢視">
+  </div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

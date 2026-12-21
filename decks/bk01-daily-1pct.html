@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BK01｜《每天更新1%的自己》10 分鐘麥肯錫導讀簡報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/deck.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body data-book-code="BK01">
+
+  <!-- Toolbar -->
+  <header class="deck-bar">
+    <div class="deck-bar-left">
+      <a class="deck-back" href="../index.html">← 回知識庫首頁</a>
+      <span class="deck-code-pill">BK01</span>
+      <span class="deck-name">《每天更新1%的自己》10 分鐘導讀</span>
+    </div>
+    <div class="deck-bar-right">
+      <div id="timerBox" class="timer-box">
+        <span>⏱</span>
+        <span id="timerDisplay">10:00</span>
+        <button id="timerToggle" type="button">開始</button>
+        <button id="timerReset" type="button">重置</button>
+      </div>
+      <button id="notesBtn" class="tb-btn" type="button" title="快捷鍵 N">📝 講稿(N)</button>
+      <button id="overviewBtn" class="tb-btn" type="button" title="快捷鍵 G">⊞ 總覽(G)</button>
+      <button id="searchBtn" class="tb-btn" type="button" title="快捷鍵 /">🔍 搜尋(/)</button>
+      <button id="bookmarkBtn" class="tb-btn" type="button">☆ 書籤</button>
+      <button id="printBtn" class="tb-btn" type="button">🖨 PDF</button>
+      <button id="fsBtn" class="tb-btn" type="button" title="快捷鍵 F">⛶ 全螢幕</button>
+    </div>
+  </header>
+  <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+
+  <!-- Stage -->
+  <main class="deck-stage">
+
+    <!-- P01: Cover -->
+    <section class="slide cover active">
+      <div class="cover-grid">
+        <div>
+          <span class="cover-kicker">高效習慣知識庫 ・ BK01 ・ 麥肯錫 10 分鐘導讀</span>
+          <h1>每天更新 1% 的自己</h1>
+          <div class="cover-sub">【日】名取芳彥 著｜東京密藏院住持｜100 個佛學微練習</div>
+          <div class="cover-claim">核心主張：不追求 180 度戲劇化翻轉，而是透過 100 個可在日常立刻執行的小練習，每天減輕 1% 壓力、在無常中守住心靈安寧。</div>
+          <div class="cover-meta">
+            <span>📑 共 14 頁（每頁約 43 秒）</span>
+            <span>🎨 5 張原創重繪向量 SVG</span>
+            <span>📚 貴州人民出版社（2026年8月版）</span>
+            <span>⌨ ←/→ 換頁・N 講稿・G 總覽</span>
+          </div>
+        </div>
+        <div class="cover-img-wrap">
+          <img src="../assets/img/bk01-cover.jpg" alt="《每天更新1%的自己》原書封面">
+        </div>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>本書提供一套不求猛藥、每天更新 1% 的佛學日常微習慣系統，核心目標是「無論何時何地都能保持心靈安寧」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>作者名取芳彥為日本真言宗密藏院住持，他在前言坦言：小時候「努力學習就受表揚、不添麻煩就好」的價值觀，踏入成人社會後失靈；本書是他親身實踐且堅持至今的減壓方法，全書約 70 千字，不含重複標題共收錄 100 個小練習。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來我們先用一頁全書架構圖，看這 100 個練習如何形成互相支撐的五層系統。</div>
+      </div>
+    </section>
+
+    <!-- P02: Book Architecture (SVG 1) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">全書架構圖</span>
+            <span class="badge-type">版型 3｜結合論法</span>
+          </div>
+          <span class="slide-num-pill">P02 / 14</span>
+        </div>
+        <h2 class="action-title">全書五章共 100 個微練習，由內而外層層支撐「心靈安寧」這個終極目標</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk01-architecture.svg" alt="《每天更新1%的自己》五章100個微練習架構圖">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》目錄與第 1–5 章整理（點圖可放大檢視）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>五個章節並非零散雞湯，而是從「身心減負→人際邊界→工作節奏→無常覺察→當下幸福」五根支柱共同托起心靈安寧。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>實際統計各章節數：第 1 章 20 則、第 2 章 19 則、第 3 章 23 則（全書最多，顯見作者最關注職場永續）、第 4 章 18 則（原書電子檔第 4 章末多出一個重複空白標題）、第 5 章 20 則，合計恰好 100 個練習。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>首先進入第 1 章，看看如何在「放手」與日常節奏中，先為過度繃緊的身心騰出空間。</div>
+      </div>
+    </section>
+
+    <!-- P03: Ch1 Physical & Mental Declutter -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 1 章｜從「放手」開始（上）</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P03 / 14</span>
+        </div>
+        <h2 class="action-title">改善生活不必靠意志力硬撐，先從早晨暖機、獨處歸宿與夜晚停腦三大放手開始</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card amber">
+            <h3>1. 早晨與身體節奏</h3>
+            <ul>
+              <li><strong>暖機 1～1.5 小時：</strong>修行僧起床後先掃除熱身、再誦經吃飯，大腦進入狀態需要時間。</li>
+              <li><strong>抑鬱就去打掃：</strong>典故「周利槃特」唸除塵去垢擦布頓悟；整理凌亂環境能轉動內心齒輪。</li>
+              <li><strong>慢飲食與敬畏：</strong>放慢吃飯速度、每週品嚐「當地味道」，感謝為自己獻出生命的食材。</li>
+            </ul>
+          </div>
+          <div class="card royal">
+            <h3>2. 獨處歸宿與停腦</h3>
+            <ul>
+              <li><strong>秘密基地：</strong>每個人都要有「能展現最真實自我」的空間（公園長椅、橋邊、咖啡店皆可）。</li>
+              <li><strong>夜晚不思考：</strong>別讓資訊刺激敏感神經，順應身體自然治癒力，讓大腦在夜裡充分休息。</li>
+              <li><strong>步行禪：</strong>只用五感接收「兩朵白花、咖喱香」，不追問種類與過往，閒下來不是罪惡。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>3. 反直覺視角轉換</h3>
+            <ul>
+              <li><strong>忙點也好：</strong>忙碌反而沒時間說人壞話或糾結按讚數（避免「小人閒居為不善」）。</li>
+              <li><strong>環境變化：</strong>搬家或轉職保留舊要素降低焦慮；絕不說前環境壞話以免種下不信任。</li>
+              <li><strong>不要一心二用：</strong>善用白噪音提高專注，但危險情境或公車上禁邊做事邊分心。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">一句話總結：先用「時間與空間的留白」幫大腦降溫，你才是時間的主人（避免看到「限時 2 小時吃到飽」就焦慮的僕人心態）。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 1 章（共 20 則練習）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>第 1 章前半揭示：管理狀態的關鍵是「減少無謂負荷」與「留出暖機、獨處、停腦的空間」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>名取引用務農老奶奶的快樂說明「歸屬感」，並強調環境轉換時「說前公司或前環境壞話」只會讓新環境的人擔心你未來也會如此說他們。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>騰出空間後，下一頁我們用一張飛輪圖，看作者向資深播音員村上正行學到的「感知力與情緒主權」循環。</div>
+      </div>
+    </section>
+
+    <!-- P04: Ch1 Perception Loop (SVG 2) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 1 章｜從「放手」開始（下）</span>
+            <span class="badge-type">版型 4｜連鎖論法</span>
+          </div>
+          <span class="slide-num-pill">P04 / 14</span>
+        </div>
+        <h2 class="action-title">透過「第一個發現」磨鍊感知力並奪回 5 秒情緒主權，就能用一句話消除冷漠</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk01-perception-loop.svg" alt="感知力與5秒情緒主權飛輪循環">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 1 章（村上正行 5 年學習會・機嫌/譏嫌戒・一日一次使人歡喜）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>幸福固然重要，但「發現幸福的心」更重要；從第一個發現到一日一次使人歡喜，形成可練習的正向飛輪。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>密藏院自 2001 年起連續 5 年邀請 NHK 與日本電視臺資深播音員村上正行開課；「每 3 分鐘加入衝擊、感動、共鳴、微笑」以及「具體描述感受而非只說今天很熱」都是能立刻用於家庭對話的練習。另外，作者提醒「不自己輕視自己」：就算臥病或休養，也在支持醫院運作。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>當自己內心更敏銳也更穩定之後，第 2 章帶我們處理每天最容易內耗的戰場：人際關係與家庭距離。</div>
+      </div>
+    </section>
+
+    <!-- P05: Ch2 Relationship Boundaries -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 2 章｜輕鬆與人相處（上）</span>
+            <span class="badge-type">版型 6｜對立論法</span>
+          </div>
+          <span class="slide-num-pill">P05 / 14</span>
+        </div>
+        <h2 class="action-title">成熟人際與家庭關係的秘訣，是把「期待回報的擔心」轉為「保有邊界的關心」</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:16%">評估維度</th>
+              <th style="width:42%">✗ 消耗模式（過度糾纏・內耗）</th>
+              <th style="width:42%">✓ 輕鬆模式（邊界清晰・自在）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>對家人的關愛</strong></td>
+              <td>「擔心」背後藏著期待，強迫對方照自己想法走，失敗後甚至責備「早說過了吧」。</td>
+              <td>轉為不需要回應的「<strong>關心</strong>」。70 歲以上長輩<strong>每月聯</strong>、80 歲以上<strong>每週聯</strong>，維持若即若離的線團。</td>
+            </tr>
+            <tr>
+              <td><strong>社交連結強度</strong></td>
+              <td>害怕被討厭而委屈自己當「乖孩子」，像寄生蟲一樣靠他人認可生存。</td>
+              <td>擁有「<strong>被討厭的勇氣</strong>」，適時把人際關係暫時「<strong>關閉（Off）</strong>」，培養獨立生存力。</td>
+            </tr>
+            <tr>
+              <td><strong>面對摩擦與批判</strong></td>
+              <td>在「何時刷浴室」等小事上爭輸贏，把批判的人與內容混為一談、心懷怨恨。</td>
+              <td>主動退一步（兩三日練習讓步）；把<strong>「批判的人」與「內容」分離</strong>，只取有用處，其餘返還。</td>
+            </tr>
+            <tr>
+              <td><strong>付出與回報</strong></td>
+              <td>常把「我好不容易…」掛嘴邊，計算盈虧，沒得到感謝就動怒。</td>
+              <td>在<strong>努力的過程本身</strong>找到意義，不過度執著結果回報；不去做必須說謊掩飾的事。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout navy">典故提醒：《法華經》「三車火宅」的善意謊言之所以有效，前提是父子間已有深厚信賴；缺乏信賴的謊言只會摧毀關係。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 2 章（前 10 則練習）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>家人像纏繞的線團——太鬆會散、太緊會死結；清楚的邊界與不求回報的關心，才能讓關係長久舒服。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>名取特別點出教育評論家建議：表揚孩子別只說「好孩子／乖孩子」，否則孩子會把重心放在討好他人上。對長輩的聯絡頻率（70 歲月聯、80 歲週聯）也非常適合直接寫進家庭行事曆。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>理解邊界之後，下一頁用一張 BCG 2×2 矩陣總結第 2 章的傾聽、共同點與放下無意義爭論。</div>
+      </div>
+    </section>
+
+    <!-- P06: Ch2 Relationship Matrix (SVG 3) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 2 章｜輕鬆與人相處（下）</span>
+            <span class="badge-type">版型 8｜BCG 2×2 矩陣</span>
+          </div>
+          <span class="slide-num-pill">P06 / 14</span>
+        </div>
+        <h2 class="action-title">傾聽的核心是「理解不等於同意」，透過尋找共同點與不強求進入右上理想區</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk01-relationship-matrix.svg" alt="成熟人際關係距離與態度2x2矩陣">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 2 章（慈悲・三種做法・理解 vs. 同意・追求但不強求）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>把「高主動關心」與「清晰心理邊界」結合，才是既溫暖又不內耗的成熟人際定位。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>做事有三種方法：「正確的做法、錯誤的做法、自己的做法」。作者建議遠離無意義爭論，不必強迫他人達到自己的標準（不進入他人的領地）。在失敗處理上，別只顧著解釋或逃避，引用《論語》「過則勿憚改」。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>搞定內心與人際後，第 3 章（全書篇幅最多、共 23 則）直接切入工作與家庭多工平衡的關鍵模型：80% 負荷原則。</div>
+      </div>
+    </section>
+
+    <!-- P07: Ch3 80% Principle (SVG 4) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 3 章｜工作小技巧（上）</span>
+            <span class="badge-type">版型 1｜一對一論法</span>
+          </div>
+          <span class="slide-num-pill">P07 / 14</span>
+        </div>
+        <h2 class="action-title">同時兼顧工作、家庭與育兒的解法不是滿載拚命，而是像冷氣一樣調降至 80% 負荷</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk01-energy-80.svg" alt="80%負荷原則三台冷氣不跳閘圖解">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 3 章〈掌握付出 80% 精力的方法〉〈改革休息方法〉〈從麻煩的工作開始做起〉</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>三台冷氣同時全開一定跳閘；保留 20% 緩衝的 80% 運轉法，才能讓工作、家庭與育兒長期共存不崩盤。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>作者的朋友問有沒有把工作、家庭、育兒都做到極致的方法，作者直言「當然沒有」；水電師傅告訴他：只要調高設定溫度讓三台冷氣以 80% 負荷運轉就不會跳閘。同時也要改革「休息方法」、把「工作」收進「人生的框架」之中，並每年至少一次思考「工作的理由」（經濟穩定／自我實現／被認可）。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>除了管理自己的負荷，職場與團隊還需要高情商的溝通與轉念技巧——我們來看第 3 章後半精華。</div>
+      </div>
+    </section>
+
+    <!-- P08: Ch3 Leadership & Communication -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 3 章｜工作小技巧（下）</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P08 / 14</span>
+        </div>
+        <h2 class="action-title">主管與成員靠「誇獎收尾、無明自覺、適時放手」三大支柱，就能化解被迫工作的煩躁</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card royal">
+            <h3>1. 溝通與斥責技巧</h3>
+            <ul>
+              <li><strong>用誇獎做結尾：</strong>最後一句最深刻，批評完記得補一句肯定（練習半年養成習慣）。</li>
+              <li><strong>別義正詞嚴斥責：</strong>「100% 正確」往往毫無用處，只會激起對方反彈；給內心留餘地。</li>
+              <li><strong>聊點工作以外的事：</strong>幽默是改變討厭職場的靈藥；把「已所欲施於人」落實在細節（如秀吉暖草鞋）。</li>
+            </ul>
+          </div>
+          <div class="card amber">
+            <h3>2. 面對焦躁與被迫工作</h3>
+            <ul>
+              <li><strong>無明自覺三層次：</strong>對別人不聽話生氣是「小才」；想對方可能有理由是「中才」；反省自己可能任性才是「<strong>大才</strong>」。</li>
+              <li><strong>被迫工作轉念 3 法：</strong>① 當作成長練習；② 滿足助人被認可欲；③ 當作累積成績的機會。</li>
+              <li><strong>拒絕的權利：</strong>量力而為婉拒，但同時也要準備好別人也可能拒絕你。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>3. 謙卑與緣起協作</h3>
+            <ul>
+              <li><strong>居高位仍自己動手：</strong>作者父親貴為住持仍掃墓園撿花，提醒自己「偉人過度威嚴就不夠瀟灑」。</li>
+              <li><strong>別說「我一個人就行」：</strong>開車出門需要道路、鋼鐵、加油站無數「緣起」，常念「多虧了大家」。</li>
+              <li><strong>理想上下關係：</strong>愛護下級、尊敬上級；有時「放手託付」反而是減少彼此損失的最佳選擇。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">一句話總結：職場不只是「得失計算」，能從「困難」中感受樂趣、從「緣分時機」中重整旗鼓的人，走得最穩最遠。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 3 章（後 15 則練習）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>溝通的關鍵在結尾情緒，成長的關鍵在「大才」的自我反省，團隊的關鍵在看見背後的「緣起」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>作者分享江戶劍士名門典故：真正的大才在別人不聽自己話時，不會只怒斥對方，而會反問「是不是我一廂情願？」這在家庭教育與公司管理上都極具殺傷力與啟發。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>跨入後半本書，第 4 章把視野拉高到人生尺度：如何放下包袱、「享受變化」並優雅面對衰老與離別？</div>
+      </div>
+    </section>
+
+    <!-- P09: Ch4 Embracing Change (Part 1) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 4 章｜享受變化的人生提示（上）</span>
+            <span class="badge-type">版型 6｜對立論法</span>
+          </div>
+          <span class="slide-num-pill">P09 / 14</span>
+        </div>
+        <h2 class="action-title">停止橫向比較並定期卸除「人生多餘行李」，才能在人生後半場維持輕盈與成長</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card royal">
+            <h3>✗ 造成焦慮的舊慣性</h3>
+            <ul>
+              <li><strong>拿自己缺點比別人優點：</strong>橫向比較會破壞安寧（如拿紅茶缺點比咖啡優點）。</li>
+              <li><strong>過度執著健康：</strong>怕生病到失控掃貨保健品，反而陷入不健康的精神狀態。</li>
+              <li><strong>背負過期行李：</strong>執著「絕對的得失、真正的愛、過去的辛苦」，越走越沉重。</li>
+              <li><strong>口頭禪「好無聊」「反正…」：</strong>像吸滿泥水的海綿，沒嘗試就先關掉所有可能性。</li>
+            </ul>
+          </div>
+          <div class="card amber">
+            <h3>✓ 享受變化的新習慣</h3>
+            <ul>
+              <li><strong>只與過去自己比「進步」：</strong>從更高視角看見自己比當年更寬容、溫柔，一步步攀登。</li>
+              <li><strong>思考生病後怎麼辦：</strong>健康是基礎，但接受「人難免生病」才是真豁達。</li>
+              <li><strong>德川家康遺訓：</strong>「人之一生，如負重遠行，不可急於求成」——每階段定期清理行李。</li>
+              <li><strong>戒掉兩句毒話：</strong>保持村上正行說的「初心」；想說「好無聊／反正」時先嚥回肚子。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">延伸提示：退休前後要寫下「在此之前」的貢獻與價值，再放鬆規劃「從今往後」想培育的新夢想；對晚輩則要容忍「不同於我的做法」，避免變老頑固。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 4 章（德川家康遺訓・成年人學習法・兩句不說的話）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「享受變化」的前提是不再拿別人當尺，也不再背著已經不需要的行李遠行。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>名取非常誠實地分享自己咽下了滿肚子的「好無聊」和「反正…」，也提醒我們：說「大聲說話更有幹勁」，低聲抱怨只會消磨能量，大聲宣示反而能啟動改變。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來看第 4 章後半的三個厚重卻溫暖的主題：生死覺察、佛學「四攝」人品、以及自我身心說明書。</div>
+      </div>
+    </section>
+
+    <!-- P10: Ch4 Four Pillars of Character & Gratitude -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 4 章｜享受變化的人生提示（下）</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P10 / 14</span>
+        </div>
+        <h2 class="action-title">體認「人固有一死」並修練「四攝」人品與身心說明書，日常就會自然充滿感謝</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-3">
+          <div class="card navy">
+            <h3>1. 「你也會死——佛祖」</h3>
+            <p>第一屆日本「寺院公告板大獎（2018）」得獎金句，並非威脅，而是讓人珍惜有限生命的真理。</p>
+            <ul>
+              <li>生、老、病、死皆「不隨己意」，是四苦的本質。</li>
+              <li>離別會帶來真實的遺憾與寂寞，需提前建立心理準備。</li>
+              <li>為<strong>故鄉與父母</strong>感到驕傲，以「多虧了…」取代自誇。</li>
+            </ul>
+          </div>
+          <div class="card amber">
+            <h3>2. 佛學「四攝」人品</h3>
+            <p>與其急著「做善事」，更重要的是「<strong>不做壞事</strong>」：</p>
+            <ul>
+              <li><strong>佈施：</strong>無條件給予（不求加倍回報）。</li>
+              <li><strong>愛語：</strong>慈愛話語（做不到就微笑沉默）。</li>
+              <li><strong>利行：</strong>不做純粹只為己利的行為。</li>
+              <li><strong>同事：</strong>站在對方立場行動，不一意孤行。</li>
+            </ul>
+          </div>
+          <div class="card royal">
+            <h3>3. 身心說明書與感謝</h3>
+            <p>在心靈與身體壞掉之前，先記錄自己的失衡警訊：</p>
+            <ul>
+              <li>愛抱怨＝過度追求回報的徵兆。</li>
+              <li>常自誇＝心靈枯竭、渴望稱讚的證明。</li>
+              <li>起嫉妒＝自認不如他人的悲慘訊號。</li>
+              <li>常為水龍頭有乾淨水等微不足道小事<strong>感恩</strong>，煩惱自然消退。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">一句話總結：「自己是自己，他人是他人」不是冷漠撇清，而是不被最多不超過三個人的「大家都這麼說」牽著鼻子走。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 4 章（寺院公告板 2018 大獎・四攝・身心說明書・感恩）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>「四攝」與「個人身心說明書」是這本書最值得家庭全員共寫的一份工具。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>名取特別提到「給予」的深層意義：重點不是給予對方什麼，而是「讓對方認識到自己擁有什麼」。另外，把分享「失敗經驗」當成禮物，能幫助因挫敗絕望的人重拾勇氣。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>現在進入最終第 5 章：當人生迷茫或遭遇不順時，我們要如何「把握當前的幸福」並踏出行動？</div>
+      </div>
+    </section>
+
+    <!-- P11: Ch5 Four Noble Truths & Action (SVG 5) -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">第 5 章｜把握「當前」的幸福</span>
+            <span class="badge-type">版型 4｜連鎖論法</span>
+          </div>
+          <span class="slide-num-pill">P11 / 14</span>
+        </div>
+        <h2 class="action-title">以「四諦」查明真相後積極放棄、練習不反應，並帶著「第一次」心態即刻行動</h2>
+      </div>
+      <div class="slide-body">
+        <div class="svg-frame">
+          <img src="../assets/svg/bk01-four-truths-action.svg" alt="四諦真相查明與行動四階梯">
+        </div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》第 5 章（共 20 則練習：四諦・不反應・孤獨・未完成・空海）</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>在佛學裡，「放棄（諦）」其實是看清真相；搞清楚原因後，才能既不反應、又能果斷以「第一次心態」行動。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>第 5 章還提供幾個極實用的習慣：將「喜歡的話」存成心理寶庫（如密藏院 120 多種地藏菩薩明信片）；享受有自我肯定感的「孤獨」而非寂寞；停止一直探尋「自我」（因為緣起隨時變化），改問身邊了解自己的人；最後如空海般，若脫離軌道，要以「更上一層樓」為目標。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>接下來我們用麥肯錫診斷矩陣，把五章的因果脈絡一次串起來。</div>
+      </div>
+    </section>
+
+    <!-- P12: Chapter Flow Synthesis -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">章節脈絡總覽</span>
+            <span class="badge-type">版型 5｜麥肯錫論法</span>
+          </div>
+          <span class="slide-num-pill">P12 / 14</span>
+        </div>
+        <h2 class="action-title">前一章的「減負與邊界」正是下一章「永續與行動」的前提，構成閉環修練系統</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:14%">邏輯維度</th>
+              <th style="width:17.2%">Ch1 放手減負</th>
+              <th style="width:17.2%">Ch2 輕鬆相處</th>
+              <th style="width:17.2%">Ch3 工作技巧</th>
+              <th style="width:17.2%">Ch4 享受變化</th>
+              <th style="width:17.2%">Ch5 當前幸福</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>核心痛點</strong></td>
+              <td>早晨慌亂、思慮過載、冷漠麻木</td>
+              <td>怕被討厭、擔心過度、爭輸贏</td>
+              <td>工作家庭失衡、被迫工作煩躁</td>
+              <td>橫向比較焦慮、抗拒老化離別</td>
+              <td>迷茫猶豫、情緒被外境牽著走</td>
+            </tr>
+            <tr>
+              <td><strong>關鍵轉換</strong></td>
+              <td>五感慢活、第一個發現、5 秒主權</td>
+              <td>擔心→關心、理解≠同意、關閉 Off</td>
+              <td>100%→80% 負荷、誇獎收尾、緣起</td>
+              <td>只比過去進步、放下過期行李</td>
+              <td>查明真相(諦)、不反應、享受未完成</td>
+            </tr>
+            <tr>
+              <td><strong>輸出前提<br>（支撐下章）</strong></td>
+              <td>有餘裕的大腦 → 才能設下人際邊界</td>
+              <td>不內耗的關係 → 才能專注永續工作</td>
+              <td>不跳閘的節奏 → 才有餘力接納變化</td>
+              <td>豁達無常觀 → 才能安住當下行動</td>
+              <td>穩定小成功 → 回到 Ch1 持續更新 1%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout navy">整本書的隱藏密碼：諸行無常（世界不斷變化）→ 因此維持「同樣狀態」反而極難 → 唯一的解答就是「每天輕巧更新 1%」。</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》全書五章論證脈絡整合</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>這不是隨機堆砌的 100 則小語，而是一條「清空→邊界→節奏→無常→當下」的嚴密遞進鏈。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>如果略過第 1 章的放手減負，很難在第 2 章做到不情緒化；如果沒有第 3 章的 80% 餘裕，也很難在家庭裡修練第 4 章的溫柔與第 5 章的不反應。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>最後來到最重要的總結頁：濃縮全書 4 個核心精華，以及讀完今晚就能立刻做的 1 件事。</div>
+      </div>
+    </section>
+
+    <!-- P13: Summary & Immediate Action -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">全書總結與落地行動</span>
+            <span class="badge-type">版型 2｜並列論法</span>
+          </div>
+          <span class="slide-num-pill">P13 / 14</span>
+        </div>
+        <h2 class="action-title">記住 4 個核心原則，並從「今晚不思考＋睡前一句暖心話」開啟 100 天微更新</h2>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="card royal">
+            <h3>全書 4 個最值得記住的精華</h3>
+            <ul>
+              <li><strong>① 80% 負荷才走得遠：</strong>像三台冷氣一樣留 20% 餘裕，工作、家庭、育兒才不會同時跳閘。</li>
+              <li><strong>② 關心取代擔心、理解≠同意：</strong>畫清邊界、尊重差異、與長輩保持規律聯繫。</li>
+              <li><strong>③ 無明自覺＋享受未完成：</strong>可以自我否定、發現缺點要表揚自己，但絕不自我厭惡。</li>
+              <li><strong>④ 建立不會消失的心靈支柱：</strong>不把幸福綁定金錢與健康，改靠感恩、彈性思維與行動經驗。</li>
+            </ul>
+          </div>
+          <div class="card navy">
+            <h3>★ 讀完立刻可以應用的 1 件事</h3>
+            <div class="big-stat">今晚 10 分鐘</div>
+            <p style="font-size:14px;font-weight:700;color:#FFFFFF;margin-bottom:8px">放下手機「夜晚不思考」＋「一日一次使人歡喜」</p>
+            <ul>
+              <li>睡前 10 分鐘不滑手機、不做檢討，讓身心自然恢復平衡。</li>
+              <li>對身邊一位家人說一句具體的<strong>認可、誇獎或感謝</strong>（或「今天真是幫大忙了！」）。</li>
+              <li>可立刻到知識庫首頁的「<strong>168 hrs 習慣打卡</strong>」打勾追蹤！</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">延伸家庭討論題：我們家每個人目前的「心靈與身體說明書」上，哪一條失衡警訊最常出現？本週各自要幫自己「放手」哪一件小事？</div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》全書精華萃取</span>
+        <span>BK01｜名取芳彥</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>與其一次立下十個宏大宏願，不如今晚就實踐「睡前不思考」與「對家人說一句使人歡喜的話」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>這兩個動作門檻極低、零成本、當晚立刻有感，正好完美呼應名取「100 天裡每天 1%」的微更新精神。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>最後一頁附上核心名詞詞典與原文出處索引，方便家庭團隊隨時搜尋與深入研讀。</div>
+      </div>
+    </section>
+
+    <!-- P14: Appendix Glossary -->
+    <section class="slide">
+      <div class="slide-head">
+        <div class="slide-meta-row">
+          <div class="slide-badges">
+            <span class="badge-ch">附錄｜核心名詞與延伸索引</span>
+            <span class="badge-type">參考詞典</span>
+          </div>
+          <span class="slide-num-pill">P14 / 14</span>
+        </div>
+        <h2 class="action-title">掌握 8 個佛學與書中核心術語，讓日常對話與關鍵字檢索更精準</h2>
+      </div>
+      <div class="slide-body">
+        <table class="s-table">
+          <thead>
+            <tr>
+              <th style="width:18%">核心術語</th>
+              <th style="width:12%">出現章節</th>
+              <th style="width:70%">書中定義與白話應用（完全忠於原典）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>諸行無常</strong></td><td>全書・Ch5</td><td>一切事物都是「緣（條件）」的集合體，條件隨時間改變，不可能永遠維持原狀；因此關鍵在「應對並享受變化」。</td></tr>
+            <tr><td><strong>緣起</strong></td><td>Ch3・Ch5</td><td>世間萬物皆因無數條件（人事物、時代、道路、鋼鐵等）相互支撐而生，提醒我們常念「多虧了大家」。</td></tr>
+            <tr><td><strong>無明自覺</strong></td><td>Ch3・Ch5</td><td>覺察「因為這點小事就被擾亂，那可不行啊」，知道自己還差得遠，是更上一層樓與消除焦躁的起點。</td></tr>
+            <tr><td><strong>機嫌（譏嫌戒）</strong></td><td>Ch1</td><td>日語「心情」源自佛教「譏嫌」— 避免引發誹謗與誤會；心靈天氣陰晴由己決定，平和優於亢奮。</td></tr>
+            <tr><td><strong>四諦（積極放棄）</strong></td><td>Ch5</td><td>苦、集、滅、道；「諦」意為「經過多方觀察查明真相」，看清真相後坦然放棄不是半途而廢。</td></tr>
+            <tr><td><strong>四攝</strong></td><td>Ch4</td><td>有品格者的四項美德：佈施（無條件給予）、愛語（慈愛言語）、利行（非純自利）、同事（站對方立場）。</td></tr>
+            <tr><td><strong>言靈</strong></td><td>Ch3</td><td>言語帶有影響心境的力量；避免脫口說出「虧了」「好無聊」「反正…」等消磨能量的話。</td></tr>
+            <tr><td><strong>周利槃特／空海</strong></td><td>Ch1・Ch5</td><td>前者因持白布掃除「除塵去垢」而頓悟；後者為弘法脫離家族仕途，證明偏離軌道要以「更上一層樓」為目標。</td></tr>
+          </tbody>
+        </table>
+        <div class="callout navy">下一本推薦銜接：<strong>BK02《不做小計劃：成就大事的 37 條人生法則》</strong> — 從「內在安寧」跨入「向外大格局突破」 → <a href="bk02-make-no-small-plans.html" style="color:#FBBF24;text-decoration:underline">直接開啟 BK02 簡報</a></div>
+      </div>
+      <div class="slide-foot">
+        <span>Source: 《每天更新1%的自己》出版信息、第 1–5 章名詞與人物（全數忠於來源，未載處不予臆測）</span>
+        <span>BK01｜完成 10 分鐘導讀</span>
+      </div>
+      <div class="speaker-notes">
+        <div class="n-sec"><strong>① 本頁結論</strong>這 8 個術語構成名取芳彥的思想底層，也已全數納入首頁「全域關鍵字搜尋」。</div>
+        <div class="n-sec"><strong>② 補充說明</strong>原書未提供的統計數據或外部佛學派別爭論，本簡報嚴格遵循「不臆測、忠於來源」原則，不予外加。</div>
+        <div class="n-sec"><strong>③ 下一頁轉場</strong>感謝參與！歡迎點選連結進入 BK02《不做小計劃》，或回首頁打卡習慣與留下家庭筆記。</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation Controls -->
+  <div class="nav-controls">
+    <button id="prevBtn" class="nav-btn" type="button">← 上一頁</button>
+    <span id="slideCounter" style="font-weight:800;font-variant-numeric:tabular-nums">1 / 14</span>
+    <span id="pacingHint" class="pacing-hint"></span>
+    <button id="nextBtn" class="nav-btn" type="button">下一頁 →</button>
+  </div>
+
+  <!-- Speaker Notes Drawer -->
+  <aside id="notesDrawer" class="notes-drawer" hidden>
+    <div class="notes-head">
+      <span>📝 三段式講者備忘稿</span>
+      <button id="notesClose" type="button">×</button>
+    </div>
+    <div id="notesBody" class="notes-body"></div>
+  </aside>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>⊞ 簡報總覽（共 14 頁）</h3>
+        <button type="button" data-close-modal="overviewModal">×</button>
+      </div>
+      <div class="modal-body"><div id="thumbGrid" class="thumb-grid"></div></div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="modal" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>🔍 本簡報快速搜尋</h3>
+        <button type="button" data-close-modal="searchModal">×</button>
+      </div>
+      <div class="modal-body">
+        <input id="deckSearchInput" class="deck-search-input" type="search" placeholder="輸入關鍵字跳轉對應頁碼…">
+        <div id="deckSearchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" type="button">×</button>
+    <img id="lightboxImg" src="" alt="SVG 放大檢視">
+  </div>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>

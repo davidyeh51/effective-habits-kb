@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高效習慣知識庫｜家庭團隊 McKinsey 10 分鐘共讀平台</title>
+  <meta name="description" content="專為自己與家庭團隊打造的「高效習慣」知識庫：麥肯錫金字塔 10 分鐘完整簡報、11 張原創重繪 SVG、全域關鍵字檢索、Google 登入與 Supabase RLS 權限治理。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/portal.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <!-- ================= Google 帳號登入閘門 ================= -->
+  <div id="loginGate" class="login-gate">
+    <div class="login-card">
+      <div class="login-badge">🔐 家庭團隊專屬知識庫</div>
+      <h1>高效習慣知識庫</h1>
+      <p class="login-sub">麥肯錫金字塔 10 分鐘導讀 × 原創 SVG 圖解 × 168 hrs 習慣實踐<br>請使用已授權之 Google 帳號登入</p>
+      <div class="login-pillars">
+        <div class="login-pillar">BK01<span>每天更新 1%</span></div>
+        <div class="login-pillar">BK02<span>不做小計劃</span></div>
+        <div class="login-pillar">BK03+<span>預留擴充框架</span></div>
+      </div>
+      <div id="gis-btn-wrap"></div>
+      <button id="oauthFallbackBtn" class="btn-oauth-fallback" type="button" hidden>
+        <span>G</span> 使用 Google 帳號登入（OAuth）
+      </button>
+      <div id="loginLoading" class="login-loading" hidden>正在驗證白名單權限與載入雲端資料…</div>
+      <div id="loginError" class="login-error" hidden></div>
+      <div class="login-foot">
+        管理者：<strong>davidyeh51@gmail.com</strong><br>
+        受 Supabase RLS 行級安全與白名單 RPC 保護・零私鑰前端架構
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 登入後主畫面 ================= -->
+  <div id="appShell" hidden>
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#top">
+          <div class="brand-mark">1%</div>
+          <div>
+            <div class="brand-title">高效習慣知識庫</div>
+            <div class="brand-sub">自己 × 家庭團隊｜McKinsey 10 分鐘共讀</div>
+          </div>
+        </a>
+        <nav class="nav-links">
+          <a href="#search">全域搜尋</a>
+          <a href="#framework">架構羅盤</a>
+          <a href="#books">書籍簡報</a>
+          <a href="#gallery">SVG 圖庫</a>
+          <a href="#collab">習慣與筆記</a>
+          <a id="navAdminLink" href="#adminSection" hidden>管理者中心</a>
+        </nav>
+        <div class="user-chip">
+          <span id="userLabel">載入中</span>
+          <span id="userRoleTag" class="role-tag">管理者</span>
+          <button id="signOutBtn" class="btn-signout" type="button">登出</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">McKinsey Structure × 168 hrs Discipline System</span>
+          <h1>以每本書為單位，<br>把高效習慣內化為家庭共同語言</h1>
+          <p>融合「內在穩態（每天更新 1% 的自己）」與「外在突破（不做小計劃：37 條人生法則）」，全站以繁體中文麥肯錫金字塔架構呈現，並預留 BK03–BK05＋ 可擴充會議簡報框架，隨時檢索、討論與打卡落地。</p>
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="decks/bk01-daily-1pct.html">▶ 開始 BK01｜每天更新 1%</a>
+            <a class="btn btn-outline-light" href="decks/bk02-make-no-small-plans.html">▶ 開始 BK02｜不做小計劃</a>
+            <a class="btn btn-outline-light" href="#search">🔍 關鍵字查找</a>
+          </div>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div id="kpiBooks" class="kpi-val amber">2 + 3</div>
+            <div class="kpi-lbl">已上線／預留擴充書籍</div>
+          </div>
+          <div class="kpi-box">
+            <div id="kpiSlides" class="kpi-val">28</div>
+            <div class="kpi-lbl">10 分鐘結構化簡報頁數</div>
+          </div>
+          <div class="kpi-box">
+            <div id="kpiSvgs" class="kpi-val">11</div>
+            <div class="kpi-lbl">原創重繪向量 SVG 圖解</div>
+          </div>
+          <div class="kpi-box">
+            <div id="kpiNotes" class="kpi-val">0</div>
+            <div class="kpi-lbl">雲端習慣與家庭筆記</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Search -->
+    <section id="search" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Global Search Engine</div>
+            <h2>全域關鍵字即時檢索</h2>
+            <p class="section-desc">跨書籍投影片標題、核心論點、三段式講稿、37 條法則速查表與家庭雲端筆記，點擊直接跳轉對應簡報頁碼。</p>
+          </div>
+        </div>
+        <div class="search-panel">
+          <div class="search-row">
+            <div class="search-input-wrap">
+              <span class="search-icon">🔍</span>
+              <input id="globalSearchInput" class="search-input" type="search" placeholder="輸入關鍵字，例如：80%、放手、無明自覺、布蘭森、家宴、多米諾骨牌…">
+            </div>
+            <select id="searchScope" class="search-select">
+              <option value="ALL">全部內容（含筆記）</option>
+            </select>
+          </div>
+          <div class="hot-tags">
+            <span>熱門查找：</span>
+            <button class="tag-btn" type="button" data-hot-tag="80%">80% 負荷</button>
+            <button class="tag-btn" type="button" data-hot-tag="放手">放手減負</button>
+            <button class="tag-btn" type="button" data-hot-tag="傾聽">傾聽技巧</button>
+            <button class="tag-btn" type="button" data-hot-tag="四諦">四諦</button>
+            <button class="tag-btn" type="button" data-hot-tag="預備、射擊">預備射擊瞄準</button>
+            <button class="tag-btn" type="button" data-hot-tag="家宴">馬里布家宴</button>
+            <button class="tag-btn" type="button" data-hot-tag="布蘭森">布蘭森</button>
+            <button class="tag-btn" type="button" data-hot-tag="20%">女性占比 20%</button>
+          </div>
+          <div id="searchMeta" class="search-meta">載入索引中…</div>
+          <div id="searchResults" class="search-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Framework Compass SVG -->
+    <section id="framework" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Architecture & Expansion Map</div>
+            <h2>可擴充知識架構羅盤（點擊圖表可放大檢視）</h2>
+            <p class="section-desc">以「內在穩態 × 外在突破」雙引擎為核心，預留 BK03–BK05（原典已在 Obsidian `A0.4.4.2 高效習慣`）及後續 BK06+ 會議單元。</p>
+          </div>
+        </div>
+        <div id="hubCompassBox" class="framework-box">
+          <img src="assets/svg/hub-compass.svg" alt="高效習慣知識庫雙引擎羅盤與擴充架構">
+        </div>
+      </div>
+    </section>
+
+    <!-- Books Catalog -->
+    <section id="books" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Meeting Decks by Book</div>
+            <h2>書籍單元與 10 分鐘會議簡報</h2>
+            <p class="section-desc">以每本書為一個獨立單位，未來每次讀書會／家庭共學只需新增一頁簡報並於管理者中心註冊即可自動串接。</p>
+          </div>
+          <div class="filter-pills">
+            <button class="pill active" type="button" data-book-filter="all">全部單元</button>
+            <button class="pill" type="button" data-book-filter="published">已上線</button>
+            <button class="pill" type="button" data-book-filter="reserved">預留擴充</button>
+          </div>
+        </div>
+        <div id="booksGrid" class="books-grid"></div>
+      </div>
+    </section>
+
+    <!-- SVG Visual Gallery -->
+    <section id="gallery" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Vector Diagram Library</div>
+            <h2>原創重繪 SVG 圖解畫廊（共 11 張）</h2>
+            <p class="section-desc">依循「零雜訊頂尖顧問簡報」規範繪製，含金字塔架構、BCG 2×2 矩陣、實證成長軸、文氏圖與原書 p.11 階梯重繪；點擊可放大燈箱檢視。</p>
+          </div>
+        </div>
+        <div id="svgGrid" class="svg-grid"></div>
+      </div>
+    </section>
+
+    <!-- Personal Bookmarks + Family Habit Tracker & Notes -->
+    <section id="collab" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Supabase Cloud Sync</div>
+            <h2>我的書籤、168 hrs 習慣打卡與家庭共讀筆記</h2>
+            <p class="section-desc">所有資料即時同步至 Supabase PostgreSQL（RLS + 白名單 RPC 保護），僅授權之家庭團隊成員可存取。</p>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-bottom:20px">
+          <h3>★ 我的重點頁書籤</h3>
+          <p class="panel-sub">在簡報播放器點選「☆ 書籤」即可收藏，跨裝置一鍵跳回重點頁。</p>
+          <div id="bookmarksList" class="bm-grid"></div>
+        </div>
+
+        <div class="dual-grid">
+          <!-- Habits Tracker -->
+          <div class="panel">
+            <h3>✅ 家庭 168 hrs 高效習慣打卡</h3>
+            <p class="panel-sub">把書中智慧轉化為每日／每週微小實踐，點選左側方框記錄今日完成。</p>
+            <form id="addHabitForm" class="form-stack">
+              <div class="form-row">
+                <select id="habitBook" class="select" style="flex:1"></select>
+                <select id="habitFreq" class="select" style="width:100px">
+                  <option value="每日">每日</option>
+                  <option value="每週">每週</option>
+                  <option value="彈性">彈性</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <input id="habitTitle" class="input" style="flex:1" placeholder="輸入要實踐的習慣（例：從麻煩工作開始先做 15 分鐘）" required>
+                <button class="btn btn-navy btn-sm" type="submit">＋ 新增習慣</button>
+              </div>
+            </form>
+            <div id="habitsList" class="list-stack"></div>
+          </div>
+
+          <!-- Family Notes -->
+          <div class="panel">
+            <h3>💬 家庭共讀討論與行動筆記</h3>
+            <p class="panel-sub">筆記會自動納入上方「全域關鍵字搜尋」，方便日後覆盤回查。</p>
+            <form id="addNoteForm" class="form-stack">
+              <div class="form-row">
+                <select id="noteBook" class="select" style="flex:1"></select>
+                <select id="noteCategory" class="select" style="width:90px">
+                  <option value="心得">心得</option>
+                  <option value="行動">行動</option>
+                  <option value="金句">金句</option>
+                  <option value="疑問">疑問</option>
+                </select>
+                <input id="noteSlide" class="input" type="number" min="0" max="99" style="width:76px" placeholder="頁碼">
+              </div>
+              <input id="noteTitle" class="input" placeholder="筆記標題（一句話重點）" required>
+              <textarea id="noteContent" class="textarea" placeholder="寫下讀後啟發、家庭討論共識或本週要執行的一件事…" required></textarea>
+              <div>
+                <button class="btn btn-amber btn-sm" type="submit">發布筆記</button>
+              </div>
+            </form>
+            <div id="notesList" class="list-stack"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="adminSection" class="section alt admin-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Admin Console • 管理者專屬</div>
+            <h2>管理者中心：家庭成員白名單與書籍擴充管理</h2>
+            <p class="section-desc">僅管理者（<strong>davidyeh51@gmail.com</strong>）可見與操作。主管理者帳號已於資料庫鎖定，防止誤停用。</p>
+          </div>
+        </div>
+
+        <div class="dual-grid">
+          <!-- Member Whitelist -->
+          <div class="panel">
+            <h3>👥 家庭成員 Google 帳號白名單</h3>
+            <p class="panel-sub">輸入家人的 Gmail 即可開通登入權限（角色可設「家庭成員」或「管理者」）。</p>
+            <form id="adminMemberForm" class="form-stack">
+              <div class="form-row">
+                <input id="amEmail" class="input" type="email" style="flex:1.4" placeholder="family@gmail.com" required>
+                <input id="amLabel" class="input" style="flex:1" placeholder="稱謂／姓名">
+                <select id="amRole" class="select" style="width:110px">
+                  <option value="member">家庭成員</option>
+                  <option value="admin">管理者</option>
+                </select>
+              </div>
+              <div>
+                <button class="btn btn-navy btn-sm" type="submit">新增／更新白名單</button>
+              </div>
+            </form>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Google Email</th><th>稱謂</th><th>角色</th><th>狀態</th><th>最近登入</th><th>操作</th></tr>
+                </thead>
+                <tbody id="membersTbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Books Expansion Registry -->
+          <div class="panel">
+            <h3>📚 書籍單元註冊與擴充管理</h3>
+            <p class="panel-sub">隨時新增 BK06+ 或將預留單元（BK03–BK05）升級為「已上線」並填入簡報路徑。</p>
+            <form id="adminBookForm" class="form-stack">
+              <div class="form-row">
+                <input id="abCode" class="input" style="width:90px" placeholder="BK06" required>
+                <input id="abSeq" class="input" type="number" style="width:70px" placeholder="序號" value="6">
+                <select id="abStatus" class="select" style="width:110px">
+                  <option value="reserved">預留擴充</option>
+                  <option value="published">已上線</option>
+                  <option value="draft">草稿</option>
+                </select>
+              </div>
+              <input id="abTitle" class="input" placeholder="書名" required>
+              <div class="form-row">
+                <input id="abAuthor" class="input" style="flex:1" placeholder="作者">
+                <input id="abCategory" class="input" style="flex:1" placeholder="分類標籤（例：精力管理）">
+              </div>
+              <input id="abSubtitle" class="input" placeholder="副標題">
+              <textarea id="abClaim" class="textarea" style="min-height:48px" placeholder="一句話核心主張"></textarea>
+              <div class="form-row">
+                <input id="abUrl" class="input" style="flex:1.5" placeholder="簡報路徑（例：decks/bk03-energy.html）">
+                <input id="abSlides" class="input" type="number" style="width:75px" placeholder="頁數" value="14">
+                <input id="abSvgs" class="input" type="number" style="width:75px" placeholder="SVG" value="5">
+              </div>
+              <input id="abTags" class="input" placeholder="標籤（以逗號分隔，例：活力,精力管理,睡眠）">
+              <div>
+                <button class="btn btn-amber btn-sm" type="submit">儲存書籍單元</button>
+              </div>
+            </form>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>代碼</th><th>書名</th><th>狀態</th><th>頁數</th><th>操作</th></tr>
+                </thead>
+                <tbody id="adminBooksTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <strong>高效習慣知識庫</strong> ｜ 對象：自己與家庭團隊成員 ｜ 麥肯錫金字塔架構 × 10 分鐘導讀簡報 × Supabase RLS<br>
+        所有內容嚴格忠於指定原典電子書摘要萃取，無捏造事實｜管理者：davidyeh51@gmail.com
+      </div>
+    </footer>
+  </div>
+
+  <!-- SVG Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="關閉">×</button>
+    <img id="lightboxImg" src="" alt="SVG 放大檢視">
+    <div id="lightboxCap" class="lightbox-cap"></div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="390" rx="14" fill="#FFFFFF"/>
+  <text x="40" y="36" font-size="12" font-weight="700" fill="#D97706" letter-spacing="1">連鎖論法｜佛教「四諦」× 積極放棄：從痛苦解惑到當下行動的四階梯</text>
+
+  <!-- Staircase 4 steps going up left-to-right -->
+  <!-- Step 1: 苦 -->
+  <rect x="44" y="218" width="204" height="114" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+  <rect x="44" y="218" width="204" height="34" rx="10" fill="#475569"/>
+  <rect x="44" y="238" width="204" height="14" fill="#475569"/>
+  <text x="146" y="241" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">① 苦｜辨識困境</text>
+  <text x="60" y="274" font-size="11.5" font-weight="700" fill="#0F172A">想讓「不如意」如己願</text>
+  <text x="60" y="294" font-size="11" fill="#475569">結果導致內心不得安寧，</text>
+  <text x="60" y="312" font-size="11" fill="#475569">執著金錢／健康等會消失之物。</text>
+
+  <!-- Step 2: 集 -->
+  <rect x="268" y="172" width="204" height="160" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+  <rect x="268" y="172" width="204" height="34" rx="10" fill="#1E3A8A"/>
+  <rect x="268" y="192" width="204" height="14" fill="#1E3A8A"/>
+  <text x="370" y="195" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">② 集｜查明真相</text>
+  <text x="284" y="228" font-size="11.5" font-weight="700" fill="#1E3A8A">「諦」＝觀察真相</text>
+  <text x="284" y="248" font-size="11" fill="#334155">放棄不是半途而廢，而是</text>
+  <text x="284" y="266" font-size="11" fill="#334155">像解謎般看清「緣的條件」：</text>
+  <text x="284" y="286" font-size="11" fill="#334155">為何煩躁？對方立場為何？</text>
+  <text x="284" y="308" font-size="10.5" fill="#64748B">寫下心靈與身體說明書</text>
+
+  <!-- Step 3: 滅 -->
+  <rect x="492" y="126" width="204" height="206" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="492" y="126" width="204" height="34" rx="10" fill="#D97706"/>
+  <rect x="492" y="146" width="204" height="14" fill="#D97706"/>
+  <text x="594" y="149" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">③ 滅｜練習不反應</text>
+  <text x="508" y="182" font-size="11.5" font-weight="700" fill="#92400E">不被外境浪潮牽著走</text>
+  <text x="508" y="202" font-size="11" fill="#334155">• 不把幸福綁定金錢</text>
+  <text x="508" y="222" font-size="11" fill="#334155">• 停止執著探尋「自我」</text>
+  <text x="508" y="242" font-size="11" fill="#334155">• 接受「偶然」與無常</text>
+  <text x="508" y="262" font-size="11" fill="#334155">• 可以自我否定</text>
+  <text x="508" y="280" font-size="11" fill="#92400E" font-weight="700">　但絕不自我厭惡！</text>
+  <text x="508" y="308" font-size="10.5" fill="#92400E">建立不會消失的心靈支柱</text>
+
+  <!-- Step 4: 道 -->
+  <rect x="716" y="76" width="204" height="256" rx="10" fill="#051C2C"/>
+  <rect x="716" y="76" width="204" height="36" rx="10" fill="#0284C7"/>
+  <rect x="716" y="96" width="204" height="16" fill="#0284C7"/>
+  <text x="818" y="99" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">④ 道｜先行動起來</text>
+  <text x="732" y="136" font-size="11.5" font-weight="700" fill="#FBBF24">4 種轉念行動心法</text>
+  <text x="732" y="160" font-size="11" fill="#E2E8F0">1. 以「報恩」態度去做</text>
+  <text x="732" y="182" font-size="11" fill="#E2E8F0">2. 當作能力測試機會</text>
+  <text x="732" y="204" font-size="11" fill="#E2E8F0">3. 用「第一次」心態嘗試</text>
+  <text x="732" y="226" font-size="11" fill="#E2E8F0">4. 感謝背後無數雙手</text>
+  <line x1="732" y1="244" x2="904" y2="244" stroke="#334155" stroke-width="1"/>
+  <text x="732" y="268" font-size="11" font-weight="700" fill="#7DD3FC">享受「未完成」的空間</text>
+  <text x="732" y="288" font-size="10.5" fill="#CBD5E1">把做不到的事當作練習，</text>
+  <text x="732" y="306" font-size="10.5" fill="#CBD5E1">脫離軌道就往更高層走。</text>
+
+  <!-- Connector Arrows -->
+  <polygon points="248,266 266,266 266,258 270,270 266,282 266,274 248,274" fill="#1E3A8A"/>
+  <polygon points="472,226 490,226 490,218 494,230 490,242 490,234 472,234" fill="#D97706"/>
+  <polygon points="696,176 714,176 714,168 718,180 714,192 714,184 696,184" fill="#0284C7"/>
+
+  <!-- Bottom ribbon -->
+  <rect x="44" y="346" width="876" height="32" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="482" y="366" font-size="11" font-weight="700" fill="#051C2C" text-anchor="middle">「行動一定能夠帶來改變。心懷覺悟前行，回首望去才會留下堅實的腳印。」 — 名取芳彥《每天更新1%的自己》第 5 章</text>
+</svg>

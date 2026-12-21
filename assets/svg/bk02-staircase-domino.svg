@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="400" rx="14" fill="#FFFFFF"/>
+  <text x="40" y="36" font-size="12" font-weight="700" fill="#0284C7" letter-spacing="1">BCG / 視覺重繪｜重繪原書 p.11「蜿蜒階梯」× 第四部分收購保德山的多米諾骨牌邏輯</text>
+
+  <!-- Left: Winding Staircase (conceptual vector redraw of page011_img001.png) -->
+  <rect x="38" y="56" width="286" height="292" rx="12" fill="#051C2C"/>
+  <text x="181" y="84" font-size="12.5" font-weight="800" fill="#FBBF24" text-anchor="middle">成功之路，永遠在建（Ch 37）</text>
+  <text x="181" y="102" font-size="10.5" fill="#94A3B8" text-anchor="middle">原書 p.11 階梯意象向量重繪</text>
+
+  <!-- Winding 3D-flat clean steps -->
+  <g transform="translate(88, 118)">
+    <polygon points="62,188 132,188 132,202 62,202" fill="#FFFFFF"/>
+    <polygon points="62,188 78,180 148,180 132,188" fill="#CBD5E1"/>
+
+    <polygon points="74,168 144,168 144,180 74,180" fill="#E2E8F0"/>
+    <polygon points="74,168 90,160 160,160 144,168" fill="#94A3B8"/>
+
+    <polygon points="88,148 158,148 158,160 88,160" fill="#FFFFFF"/>
+    <polygon points="88,148 104,140 174,140 158,148" fill="#38BDF8"/>
+
+    <polygon points="70,128 140,128 140,140 70,140" fill="#E2E8F0"/>
+    <polygon points="70,128 86,120 156,120 140,128" fill="#94A3B8"/>
+
+    <polygon points="48,108 118,108 118,120 48,120" fill="#FFFFFF"/>
+    <polygon points="48,108 64,100 134,100 118,108" fill="#CBD5E1"/>
+
+    <polygon points="28,88 98,88 98,100 28,100" fill="#E2E8F0"/>
+    <polygon points="28,88 44,80 114,80 98,88" fill="#38BDF8"/>
+
+    <polygon points="44,68 114,68 114,80 44,80" fill="#FFFFFF"/>
+    <polygon points="44,68 60,60 130,60 114,68" fill="#CBD5E1"/>
+
+    <polygon points="62,48 132,48 132,60 62,60" fill="#FEF3C7"/>
+    <polygon points="62,48 78,40 148,40 132,48" fill="#FBBF24"/>
+
+    <polygon points="78,26 148,26 148,40 78,40" fill="#D97706"/>
+    <polygon points="78,26 94,18 164,18 148,26" fill="#FCD34D"/>
+  </g>
+  <text x="181" y="336" font-size="10.5" fill="#E2E8F0" text-anchor="middle">非直線上升，而是螺旋試錯登頂</text>
+
+  <!-- Right: Domino Chain Strategy (Ch 30-36) -->
+  <text x="356" y="76" font-size="14" font-weight="800" fill="#051C2C">保德山 4,000 萬美元收購的四張決定性多米諾骨牌</text>
+
+  <!-- Domino 1 -->
+  <rect x="356" y="96" width="566" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="356" y="96" width="54" height="56" rx="10" fill="#1E3A8A"/>
+  <text x="383" y="130" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="426" y="119" font-size="13" font-weight="800" fill="#051C2C">偶遇轉折：宇宙飛船沒有後視鏡（Ch 30–31）</text>
+  <text x="426" y="139" font-size="11.2" fill="#475569">原定 1 小時的咖啡會談聊了 8 小時，直奔猶他保德山；帳戶僅 $1M 卻敢啟動 $40M 計劃。</text>
+
+  <!-- Domino 2 -->
+  <rect x="356" y="164" width="566" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="356" y="164" width="54" height="56" rx="10" fill="#0284C7"/>
+  <text x="383" y="198" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="426" y="187" font-size="13" font-weight="800" fill="#051C2C">結盟核心：一對一推動外圍（Ch 32–34）</text>
+  <text x="426" y="207" font-size="11.2" fill="#475569">不靠社群群發，而是讓最核心支持者以一對一方式口耳相傳，成為「熟人經濟」大使。</text>
+
+  <!-- Domino 3 (HERO) -->
+  <rect x="356" y="232" width="566" height="56" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="356" y="232" width="54" height="56" rx="10" fill="#D97706"/>
+  <text x="383" y="266" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="426" y="255" font-size="13" font-weight="800" fill="#92400E">關鍵骨牌：理查德·布蘭森加入（Ch 35）★</text>
+  <text x="426" y="275" font-size="11.2" fill="#78350F">人們不一定信任新團隊，但絕對信任「同行是誰」；指標人物加入即向市場發出強烈信號。</text>
+
+  <!-- Domino 4 -->
+  <rect x="356" y="300" width="566" height="48" rx="10" fill="#051C2C"/>
+  <rect x="356" y="300" width="54" height="48" rx="10" fill="#15803D"/>
+  <text x="383" y="330" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="426" y="321" font-size="12.5" font-weight="800" fill="#FBBF24">壓力成就鑽石：沒有退路才全力動員（Ch 36–37）</text>
+  <text x="426" y="338" font-size="10.8" fill="#CBD5E1">7 次延期後直升機逼近，4 月 24 日下午 5 點最後期限促使整個社區史無前例完成交割。</text>
+
+  <!-- Footer -->
+  <rect x="38" y="362" width="884" height="26" rx="6" fill="#F1F5F9"/>
+  <text x="480" y="379" font-size="10.5" fill="#475569" text-anchor="middle">Source: 《不做小計劃》第 11 頁階梯插圖概念重繪 × 第 30–37 章｜「執行比想法重要；一旦找到核心骨牌，外圍自然跟進。」</text>
+</svg>

@@ -1,0 +1,62 @@
+[
+  {
+    "code": "BK01",
+    "seq": 1,
+    "title": "每天更新1%的自己",
+    "author": "【日】名取芳彥",
+    "category": "內在穩態 × 微習慣",
+    "status": "published",
+    "deck_url": "decks/bk01-daily-1pct.html",
+    "slide_count": 14,
+    "duration_min": 10,
+    "svg_count": 5
+  },
+  {
+    "code": "BK02",
+    "seq": 2,
+    "title": "不做小計劃：成就大事的37條人生法則",
+    "author": "【美】埃利奧特·比斯諾等 4 人",
+    "category": "外在突破 × 社群與格局",
+    "status": "published",
+    "deck_url": "decks/bk02-make-no-small-plans.html",
+    "slide_count": 14,
+    "duration_min": 10,
+    "svg_count": 5
+  },
+  {
+    "code": "BK03",
+    "seq": 3,
+    "title": "高效能人士的8個活力法則",
+    "author": "【美】瑪麗·安德森",
+    "category": "身心活力 × 精力管理",
+    "status": "reserved",
+    "deck_url": "",
+    "slide_count": 0,
+    "duration_min": 10,
+    "svg_count": 0
+  },
+  {
+    "code": "BK04",
+    "seq": 4,
+    "title": "10倍成長思維",
+    "author": "丹．蘇利文",
+    "category": "十倍跳躍 × 專注取捨",
+    "status": "reserved",
+    "deck_url": "",
+    "slide_count": 0,
+    "duration_min": 10,
+    "svg_count": 0
+  },
+  {
+    "code": "BK05",
+    "seq": 5,
+    "title": "成功者的互利方程",
+    "author": "丹．蘇利文",
+    "category": "互利協作 × 價值共創",
+    "status": "reserved",
+    "deck_url": "",
+    "slide_count": 0,
+    "duration_min": 10,
+    "svg_count": 0
+  }
+]

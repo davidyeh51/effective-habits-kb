@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="400" rx="14" fill="#FFFFFF"/>
+  <text x="40" y="36" font-size="12" font-weight="700" fill="#0284C7" letter-spacing="1">一對一論法｜原書實證數據：5 年內聚會規模放大 70 倍，並逆勢完成 4,000 萬美元收購</text>
+
+  <!-- Baseline Y=286 -->
+  <line x1="64" y1="286" x2="904" y2="286" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Bars: Guest Scale (Left 5) -->
+  <!-- 2008.04 Alta ~20 -->
+  <rect x="82" y="274" width="84" height="12" rx="3" fill="#94A3B8"/>
+  <text x="124" y="264" font-size="13" font-weight="800" fill="#475569" text-anchor="middle">~20 人</text>
+  <text x="124" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2008.04</text>
+  <text x="124" y="325" font-size="10.5" fill="#64748B" text-anchor="middle">猶他阿爾塔</text>
+  <text x="124" y="340" font-size="10" fill="#94A3B8" text-anchor="middle">9 間臥室滑雪屋</text>
+
+  <!-- 2008.10 Mexico 60 -->
+  <rect x="206" y="260" width="84" height="26" rx="3" fill="#94A3B8"/>
+  <text x="248" y="250" font-size="13" font-weight="800" fill="#475569" text-anchor="middle">60 人</text>
+  <text x="248" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2008 秋</text>
+  <text x="248" y="325" font-size="10.5" fill="#64748B" text-anchor="middle">墨西哥卡門海灘</text>
+  <text x="248" y="340" font-size="10" fill="#94A3B8" text-anchor="middle">雷曼破產期照辦</text>
+
+  <!-- 2009.04 Aspen 100+ -->
+  <rect x="330" y="242" width="84" height="44" rx="3" fill="#64748B"/>
+  <text x="372" y="232" font-size="13" font-weight="800" fill="#334155" text-anchor="middle">100+ 人</text>
+  <text x="372" y="216" font-size="10" font-weight="700" fill="#D97706" text-anchor="middle">募 25 萬美元公益</text>
+  <text x="372" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2009.04</text>
+  <text x="372" y="325" font-size="10.5" fill="#64748B" text-anchor="middle">阿斯彭瑞吉酒店</text>
+  <text x="372" y="340" font-size="10" fill="#94A3B8" text-anchor="middle">前接白宮體驗日</text>
+
+  <!-- 2010.05 DC10 500 -->
+  <rect x="454" y="196" width="84" height="90" rx="4" fill="#1E3A8A"/>
+  <text x="496" y="186" font-size="14" font-weight="800" fill="#1E3A8A" text-anchor="middle">500 人</text>
+  <text x="496" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2010.05</text>
+  <text x="496" y="325" font-size="10.5" fill="#475569" text-anchor="middle">華盛頓 DC10</text>
+  <text x="496" y="340" font-size="10" fill="#64748B" text-anchor="middle">青年領袖達沃斯</text>
+
+  <!-- 2011.04 Summit at Sea 1,400 -->
+  <rect x="578" y="88" width="84" height="198" rx="4" fill="#0284C7"/>
+  <text x="620" y="76" font-size="16" font-weight="800" fill="#0284C7" text-anchor="middle">1,400 人</text>
+  <text x="620" y="128" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">70× 成長</text>
+  <text x="620" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2011.04</text>
+  <text x="620" y="325" font-size="10.5" fill="#0369A1" text-anchor="middle">海上頂峰遊輪</text>
+  <text x="620" y="340" font-size="10" fill="#64748B" text-anchor="middle">18 人團隊同住籌備</text>
+
+  <!-- Strategic Pivot: Malibu 100 -->
+  <rect x="702" y="244" width="66" height="42" rx="4" fill="#051C2C"/>
+  <text x="735" y="234" font-size="12" font-weight="800" fill="#051C2C" text-anchor="middle">100 人/場</text>
+  <text x="735" y="308" font-size="11.5" font-weight="800" fill="#051C2C" text-anchor="middle">2011 夏</text>
+  <text x="735" y="325" font-size="10.5" fill="#475569" text-anchor="middle">馬里布家宴</text>
+  <text x="735" y="340" font-size="10" fill="#64748B" text-anchor="middle">重回親密連結</text>
+
+  <!-- Milestone Peak: Powder Mountain $40M -->
+  <rect x="794" y="88" width="110" height="198" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="794" y="88" width="110" height="42" rx="6" fill="#D97706"/>
+  <text x="849" y="106" font-size="10.5" font-weight="700" fill="#FEF3C7" text-anchor="middle">實體家園交割</text>
+  <text x="849" y="123" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">2013.04.24</text>
+  <text x="849" y="168" font-size="22" font-weight="900" fill="#92400E" text-anchor="middle">$40M</text>
+  <text x="849" y="190" font-size="11" font-weight="700" fill="#92400E" text-anchor="middle">收購猶他保德山</text>
+  <line x1="808" y1="206" x2="890" y2="206" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="849" y="226" font-size="10.5" fill="#78350F" text-anchor="middle">定金 $20M</text>
+  <text x="849" y="244" font-size="10.5" fill="#78350F" text-anchor="middle">當時帳戶僅 $1M</text>
+  <text x="849" y="264" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="middle">布蘭森領頭加入</text>
+  <text x="849" y="308" font-size="11.5" font-weight="800" fill="#92400E" text-anchor="middle">2013.04</text>
+  <text x="849" y="325" font-size="10.5" fill="#92400E" text-anchor="middle">保德山頂峰家園</text>
+  <text x="849" y="340" font-size="10" fill="#B45309" text-anchor="middle">截止日逼出奇蹟</text>
+
+  <!-- Trend annotation -->
+  <path d="M124 252 Q 372 210 620 68" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <!-- Footer -->
+  <rect x="64" y="358" width="840" height="28" rx="6" fill="#F8FAFC"/>
+  <text x="484" y="376" font-size="10.5" fill="#475569" text-anchor="middle">Source: 《不做小計劃》第 4–37 章｜金額單位：美元（4,000 萬收購款／2,000 萬定金／公司帳上約 100 萬流動資金）</text>
+</svg>

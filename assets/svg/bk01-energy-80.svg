@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="390" rx="14" fill="#FFFFFF"/>
+  <text x="40" y="36" font-size="12" font-weight="700" fill="#D97706" letter-spacing="1">一對一論法｜密藏院「三台冷氣跳閘」隱喻：為何 80% 負荷才是永續解法</text>
+
+  <!-- Left: Overloaded 100% -->
+  <rect x="38" y="58" width="424" height="262" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.6"/>
+  <rect x="38" y="58" width="424" height="40" rx="12" fill="#B91C1C"/>
+  <rect x="38" y="84" width="424" height="14" fill="#B91C1C"/>
+  <text x="250" y="84" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">✗ 舊模式：三項同時 100% 滿載運轉 → 跳閘</text>
+
+  <!-- 3 bars 100% -->
+  <text x="64" y="138" font-size="12.5" font-weight="700" fill="#7F1D1D">工作</text>
+  <rect x="118" y="122" width="260" height="24" rx="5" fill="#FCA5A5"/>
+  <rect x="118" y="122" width="260" height="24" rx="5" fill="#DC2626"/>
+  <text x="392" y="139" font-size="12" font-weight="800" fill="#991B1B">100%</text>
+
+  <text x="64" y="182" font-size="12.5" font-weight="700" fill="#7F1D1D">家庭</text>
+  <rect x="118" y="166" width="260" height="24" rx="5" fill="#DC2626"/>
+  <text x="392" y="183" font-size="12" font-weight="800" fill="#991B1B">100%</text>
+
+  <text x="64" y="226" font-size="12.5" font-weight="700" fill="#7F1D1D">育兒</text>
+  <rect x="118" y="210" width="260" height="24" rx="5" fill="#DC2626"/>
+  <text x="392" y="227" font-size="12" font-weight="800" fill="#991B1B">100%</text>
+
+  <rect x="64" y="256" width="372" height="46" rx="8" fill="#FEE2E2"/>
+  <text x="250" y="276" font-size="12.5" font-weight="800" fill="#991B1B" text-anchor="middle">總負荷超載 → 總電源跳閘（身心崩潰・關係冷漠）</text>
+  <text x="250" y="294" font-size="11" fill="#7F1D1D" text-anchor="middle">想每項都完美，結果三根棍子組成三角錐反而站不穩</text>
+
+  <!-- Right: Sustainable 80% -->
+  <rect x="498" y="58" width="424" height="262" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="2"/>
+  <rect x="498" y="58" width="424" height="40" rx="12" fill="#051C2C"/>
+  <rect x="498" y="84" width="424" height="14" fill="#051C2C"/>
+  <text x="710" y="84" font-size="13.5" font-weight="800" fill="#FBBF24" text-anchor="middle">✓ 新模式：微調設定至 80% 負荷 → 同時穩定運作</text>
+
+  <!-- 3 bars 80% + 20% buffer -->
+  <text x="524" y="138" font-size="12.5" font-weight="700" fill="#051C2C">工作</text>
+  <rect x="578" y="122" width="260" height="24" rx="5" fill="#E2E8F0"/>
+  <rect x="578" y="122" width="208" height="24" rx="5" fill="#1E3A8A"/>
+  <text x="850" y="139" font-size="12" font-weight="800" fill="#1E3A8A">80%</text>
+  <text x="812" y="138" font-size="9.5" font-weight="700" fill="#475569" text-anchor="middle">餘裕</text>
+
+  <text x="524" y="182" font-size="12.5" font-weight="700" fill="#051C2C">家庭</text>
+  <rect x="578" y="166" width="260" height="24" rx="5" fill="#E2E8F0"/>
+  <rect x="578" y="166" width="208" height="24" rx="5" fill="#D97706"/>
+  <text x="850" y="183" font-size="12" font-weight="800" fill="#92400E">80%</text>
+  <text x="812" y="182" font-size="9.5" font-weight="700" fill="#475569" text-anchor="middle">餘裕</text>
+
+  <text x="524" y="226" font-size="12.5" font-weight="700" fill="#051C2C">育兒</text>
+  <rect x="578" y="210" width="260" height="24" rx="5" fill="#E2E8F0"/>
+  <rect x="578" y="210" width="208" height="24" rx="5" fill="#0284C7"/>
+  <text x="850" y="227" font-size="12" font-weight="800" fill="#0369A1">80%</text>
+  <text x="812" y="226" font-size="9.5" font-weight="700" fill="#475569" text-anchor="middle">餘裕</text>
+
+  <rect x="524" y="256" width="372" height="46" rx="8" fill="#DCFCE7"/>
+  <text x="710" y="276" font-size="12.5" font-weight="800" fill="#166534" text-anchor="middle">不跳閘！三台同時開啟且長期穩定（保留 20% 緩衝）</text>
+  <text x="710" y="294" font-size="11" fill="#14532D" text-anchor="middle">不是各切 33%，而是調降完美主義溫度，同時兼顧三者</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="38" y="336" width="884" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="480" y="361" font-size="12" font-weight="700" fill="#051C2C" text-anchor="middle">配套習慣：改革「休息方法」＞ 改革「工作方法」｜把「工作」收進「人生框架」，從麻煩事開始先做完</text>
+</svg>

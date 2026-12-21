@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="440" rx="14" fill="#FFFFFF"/>
+  <!-- Top Goal -->
+  <rect x="230" y="18" width="500" height="62" rx="10" fill="#051C2C"/>
+  <text x="480" y="44" font-size="11" font-weight="700" fill="#FBBF24" text-anchor="middle" letter-spacing="1.2">終極目標｜CORE THESIS</text>
+  <text x="480" y="67" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">無論何時何地，都能保持心靈的安寧（每天更新 1%）</text>
+
+  <!-- Upward Arrows from 5 pillars to top -->
+  <path d="M108 128 L108 102 L480 102 L480 82" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <path d="M294 128 L294 102" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <path d="M480 128 L480 82" fill="none" stroke="#D97706" stroke-width="2.2"/>
+  <path d="M666 128 L666 102" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <path d="M852 128 L852 102 L480 102" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <polygon points="480,80 474,90 486,90" fill="#D97706"/>
+
+  <!-- 5 Chapter Columns -->
+  <!-- Ch1 -->
+  <rect x="26" y="128" width="164" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="26" y="128" width="164" height="44" rx="10" fill="#1E3A8A"/>
+  <rect x="26" y="158" width="164" height="14" fill="#1E3A8A"/>
+  <text x="108" y="148" font-size="11" font-weight="700" fill="#BFDBFE" text-anchor="middle">第 1 章｜20 個練習</text>
+  <text x="108" y="166" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">從「放手」開始</text>
+  <text x="40" y="198" font-size="11.5" font-weight="700" fill="#0F172A">層次：身心減負</text>
+  <text x="40" y="220" font-size="11" fill="#475569">• 早晨 1~1.5hr 熱身</text>
+  <text x="40" y="240" font-size="11" fill="#475569">• 獨處秘密基地歸宿</text>
+  <text x="40" y="260" font-size="11" fill="#475569">• 夜晚停止思考</text>
+  <text x="40" y="280" font-size="11" fill="#475569">• 步行禪五感接收</text>
+  <text x="40" y="300" font-size="11" fill="#475569">• 一日一次使人歡喜</text>
+  <rect x="38" y="314" width="140" height="24" rx="6" fill="#E0F2FE"/>
+  <text x="108" y="330" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">先騰出心理空間</text>
+
+  <!-- Ch2 -->
+  <rect x="212" y="128" width="164" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="212" y="128" width="164" height="44" rx="10" fill="#1E3A8A"/>
+  <rect x="212" y="158" width="164" height="14" fill="#1E3A8A"/>
+  <text x="294" y="148" font-size="11" font-weight="700" fill="#BFDBFE" text-anchor="middle">第 2 章｜19 個練習</text>
+  <text x="294" y="166" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">輕鬆與人相處</text>
+  <text x="226" y="198" font-size="11.5" font-weight="700" fill="#0F172A">層次：人際邊界</text>
+  <text x="226" y="220" font-size="11" fill="#475569">• 人際暫時關閉 Off</text>
+  <text x="226" y="240" font-size="11" fill="#475569">• 被討厭的勇氣</text>
+  <text x="226" y="260" font-size="11" fill="#475569">• 擔心轉為關心</text>
+  <text x="226" y="280" font-size="11" fill="#475569">• 理解 ≠ 同意傾聽</text>
+  <text x="226" y="300" font-size="11" fill="#475569">• 追求但不強求</text>
+  <rect x="224" y="314" width="140" height="24" rx="6" fill="#E0F2FE"/>
+  <text x="294" y="330" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">減少無效摩擦內耗</text>
+
+  <!-- Ch3 Highlighted -->
+  <rect x="398" y="128" width="164" height="222" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <rect x="398" y="128" width="164" height="44" rx="10" fill="#D97706"/>
+  <rect x="398" y="158" width="164" height="14" fill="#D97706"/>
+  <text x="480" y="148" font-size="11" font-weight="700" fill="#FEF3C7" text-anchor="middle">第 3 章｜23 個練習★最多</text>
+  <text x="480" y="166" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">工作小技巧</text>
+  <text x="412" y="198" font-size="11.5" font-weight="700" fill="#92400E">層次：節奏與承擔</text>
+  <text x="412" y="220" font-size="11" fill="#475569">• 付出 80% 精力原則</text>
+  <text x="412" y="240" font-size="11" fill="#475569">• 改革「休息方法」</text>
+  <text x="412" y="260" font-size="11" fill="#475569">• 用誇獎做結尾</text>
+  <text x="412" y="280" font-size="11" fill="#475569">• 從麻煩工作開始</text>
+  <text x="412" y="300" font-size="11" fill="#475569">• 愛護下級尊敬上級</text>
+  <rect x="410" y="314" width="140" height="24" rx="6" fill="#FDE68A"/>
+  <text x="480" y="330" font-size="10.5" font-weight="700" fill="#92400E" text-anchor="middle">永續輸出不跳閘</text>
+
+  <!-- Ch4 -->
+  <rect x="584" y="128" width="164" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="584" y="128" width="164" height="44" rx="10" fill="#1E3A8A"/>
+  <rect x="584" y="158" width="164" height="14" fill="#1E3A8A"/>
+  <text x="666" y="148" font-size="11" font-weight="700" fill="#BFDBFE" text-anchor="middle">第 4 章｜18 個練習</text>
+  <text x="666" y="166" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">享受變化提示</text>
+  <text x="598" y="198" font-size="11.5" font-weight="700" fill="#0F172A">層次：無常覺察</text>
+  <text x="598" y="220" font-size="11" fill="#475569">• 只與過去自己比較</text>
+  <text x="598" y="240" font-size="11" fill="#475569">• 放下人生多餘行李</text>
+  <text x="598" y="260" font-size="11" fill="#475569">• 佛學「四攝」人品</text>
+  <text x="598" y="280" font-size="11" fill="#475569">• 身心使用說明書</text>
+  <text x="598" y="300" font-size="11" fill="#475569">• 不說好無聊／反正</text>
+  <rect x="596" y="314" width="140" height="24" rx="6" fill="#E0F2FE"/>
+  <text x="666" y="330" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">從容面對衰老變化</text>
+
+  <!-- Ch5 -->
+  <rect x="770" y="128" width="164" height="222" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="770" y="128" width="164" height="44" rx="10" fill="#1E3A8A"/>
+  <rect x="770" y="158" width="164" height="14" fill="#1E3A8A"/>
+  <text x="852" y="148" font-size="11" font-weight="700" fill="#BFDBFE" text-anchor="middle">第 5 章｜20 個練習</text>
+  <text x="852" y="166" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">把握當前幸福</text>
+  <text x="784" y="198" font-size="11.5" font-weight="700" fill="#0F172A">層次：當下行動</text>
+  <text x="784" y="220" font-size="11" fill="#475569">• 永遠不消失的支柱</text>
+  <text x="784" y="240" font-size="11" fill="#475569">• 積極放棄（四諦）</text>
+  <text x="784" y="260" font-size="11" fill="#475569">• 練習「不反應」</text>
+  <text x="784" y="280" font-size="11" fill="#475569">• 用第一次心態去做</text>
+  <text x="784" y="300" font-size="11" fill="#475569">• 享受「未完成」</text>
+  <rect x="782" y="314" width="140" height="24" rx="6" fill="#E0F2FE"/>
+  <text x="852" y="330" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">安住當下持續升級</text>
+
+  <!-- Foundation bar -->
+  <rect x="26" y="370" width="908" height="48" rx="8" fill="#0F172A"/>
+  <text x="480" y="392" font-size="12" font-weight="700" fill="#FBBF24" text-anchor="middle">佛學底層支柱：諸行無常（變化是常態）× 緣起（萬事皆有條件組合）× 無明自覺（覺察不足即是起點）</text>
+  <text x="480" y="409" font-size="10.5" fill="#CBD5E1" text-anchor="middle">合計 20 + 19 + 23 + 18 + 20 = 100 個真實生活練習（不含第四章末重複標題）</text>
+</svg>
